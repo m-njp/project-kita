@@ -229,7 +229,7 @@ class DoctorCommand extends Command
         return null;
     }
 
-    /** Optional for a clean clone; Capitol report uploads need it on the queue worker (D34, D42). */
+    /** Optional for a clean clone; Capitol report uploads need it on the queue worker. */
     private function checkCoaTools(): string
     {
         return is_file((string) config('cagayan.finances.uploads.python'))

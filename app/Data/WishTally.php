@@ -4,7 +4,7 @@ namespace App\Data;
 
 /**
  * M17. Wishes for a type, a named business, or both in one town.
- * registeredCount stays null until business records exist (roadmap F4),
+ * registeredCount stays null until business records exist,
  * and the page shows "Not available", never 0.
  */
 final readonly class WishTally

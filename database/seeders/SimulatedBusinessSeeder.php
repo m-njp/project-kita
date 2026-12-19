@@ -14,8 +14,8 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 /**
- * Simulated businesses for Tuguegarao City, 2020 to 2026, labeled "Simulated data" (D10, D37).
- * It meets database.md "Seeder requirements" 3 to 7, 9, and 12 to 14, follows the business_years status rules, and
+ * Simulated businesses for Tuguegarao City, 2020 to 2026, labeled "Simulated data".
+ * It meets docs/06-database.md "Seeder requirements" 3 to 7, 9, and 12 to 14, follows the business_years status rules, and
  * builds dynamic sector trends from cagayan.simulation.trends (growth, decline with rising closures, flat sectors,
  * rebound, and early warnings). No barangay holds more than cagayan.simulation.max_per_barangay records, and every
  * name is unique in its barangay.
@@ -518,7 +518,7 @@ class SimulatedBusinessSeeder extends Seeder
     }
 
     /**
-     * Status rules 1 to 3 in database.md: first row new or renewed, then renewed until one non-renewal or closure.
+     * Status rules 1 to 3 in docs/06-database.md, "business_years": first row new or renewed, then renewed until one non-renewal or closure.
      * A null endYear renews at random, 0 always renews, and a year ends the business with endStatus that year.
      *
      * @return list<array{year: int, status: string, declared_gross_sales: string|null}>

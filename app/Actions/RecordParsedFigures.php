@@ -12,7 +12,7 @@ use Illuminate\Support\Str;
 
 /**
  * Figures the parser read from one uploaded report. New or changed amounts wait as pending, credited to the uploader,
- * so another person signs them off (D35). An unchanged amount keeps its sign-off and only refreshes its citation.
+ * so another person signs them off. An unchanged amount keeps its sign-off and only refreshes its citation.
  */
 final class RecordParsedFigures
 {

@@ -334,7 +334,7 @@ test('the retired measures are not offered', function () {
 
 test('the learning guide retains the shared help definitions', function () {
     $guide = json_decode(file_get_contents(resource_path('content/analytics-guide.json')), true, flags: JSON_THROW_ON_ERROR);
-    $written = file_get_contents(base_path('docs/product/analytics-guide.md'));
+    $written = file_get_contents(base_path('docs/reference/analytics-guide.md'));
     foreach ($guide['topics'] as $topic) {
         expect($written)->toContain($topic['summary']);
         foreach ($topic['metrics'] as $metric) {

@@ -6,7 +6,7 @@ use App\Data\GuardedFigure;
 use InvalidArgumentException;
 
 /**
- * The only place that decides whether a sales figure may be shown (D8, privacy rules P2 to P7).
+ * The only place that decides whether a sales figure may be shown (privacy rules P2 to P7).
  */
 final class PrivacyGuard
 {

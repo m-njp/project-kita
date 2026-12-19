@@ -53,7 +53,7 @@ function plotted(history: FinancialHistory, ids?: string[]): boolean {
 
 /**
  * The Executive Summary as COA prints it: Financial Condition, Results of Operation and Budget Execution, one row per
- * line and one column per fiscal year (design.md, "Executive Summary View"). Every figure is already loaded, so the
+ * line and one column per fiscal year (design.md, "Report Table"). Every figure is already loaded, so the
  * period and the year links change only local history.
  */
 export function ExecutiveSummary({

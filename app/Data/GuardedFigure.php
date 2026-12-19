@@ -3,7 +3,7 @@
 namespace App\Data;
 
 /**
- * A sales figure after the privacy guard (privacy-rules.md, "The guard"). Public figures carry a band, never a value (P7).
+ * A sales figure after the privacy guard (privacy.md, "The guard"). Public figures carry a band, never a value (P7).
  */
 final readonly class GuardedFigure
 {

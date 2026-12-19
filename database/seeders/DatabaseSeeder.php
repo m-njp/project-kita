@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
      * Seed the application's database.
      *
      * Towns and their public figures, business categories and types, demo wishes, and the
-     * simulated business records only when CAGAYAN_SIMULATED is true (database.md, "Seeder requirements").
+     * simulated business records only when CAGAYAN_SIMULATED is true (docs/06-database.md, "Seeder requirements").
      */
     public function run(): void
     {

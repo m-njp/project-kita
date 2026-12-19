@@ -27,10 +27,10 @@ use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 
 /**
- * Loads data/towns/finances into the ledger (D35). Parsed figures arrive pending; reviews.csv and
+ * Loads data/towns/finances into the ledger. Parsed figures arrive pending; reviews.csv and
  * manual-figures.csv replay sign-offs exported by finances:export. Manual rows already in the database
  * are never deleted, and a parsed figure whose value changed goes back to pending. Only Executive Summary
- * documents and figures load (D49); data/towns/finances/history is a frozen record that is never read.
+ * documents and figures load; data/towns/finances/history is a frozen record that is never read.
  * Nothing is written when a file is invalid or would remove or replace reviewed source evidence.
  */
 #[Signature('finances:import {--path=data/towns/finances : Folder, relative to the project root}')]
@@ -200,7 +200,7 @@ final class ImportFinancesCommand extends Command
             $this->applyReview($signOff, $item, $documentIds, $reviewFigures);
         }
 
-        // Replayed after parsed reviews so manual corrections keep the last word (D35).
+        // Replayed after parsed reviews so manual corrections keep the last word.
         usort($manual, fn (array $a, array $b) => [$a['row']['reviewed_on'], $a['row']['status'] !== 'superseded'] <=> [$b['row']['reviewed_on'], $b['row']['status'] !== 'superseded']);
         $manualFigures = $manual === [] ? [] : FinanceFigure::query()
             ->whereIn('public_id', array_column(array_column($manual, 'row'), 'public_id'))->get()->keyBy('public_id')->all();
@@ -370,7 +370,7 @@ final class ImportFinancesCommand extends Command
             $this->problem('documents.csv', $line, match (true) {
                 ! isset($towns[$row['psgc_code']]) => "unknown town code {$row['psgc_code']}",
                 ! ctype_digit($row['fiscal_year']) => "fiscal_year {$row['fiscal_year']} is not a year",
-                $row['kind'] !== FinanceDocumentKind::ExecutiveSummary->value => "kind {$row['kind']} is not read; the Executive Summary is the only source of figures (D49)",
+                $row['kind'] !== FinanceDocumentKind::ExecutiveSummary->value => "kind {$row['kind']} is not read; the Executive Summary is the only source of figures",
                 FinanceAvailability::tryFrom($row['availability']) === null => "unknown availability {$row['availability']}",
                 $available && Validator::make(['source_url' => $row['source_url']], ['source_url' => ['required', 'url:https', 'max:'.config('cagayan.finances.source_url_max'), new OfficialCoaUrl]])->fails() => 'source_url must be an official HTTPS COA link',
                 $available && ! preg_match('/^[0-9a-f]{64}$/', $row['sha256']) => 'sha256 must be 64 lower-case hex characters',
@@ -398,7 +398,7 @@ final class ImportFinancesCommand extends Command
             $key = "{$row['psgc_code']} {$row['reported_in_year']} {$row['document_kind']} {$row['line_code']} {$row['fiscal_year']} {$row['basis']}";
             $this->problem($file, $line, match (true) {
                 ! isset($towns[$row['psgc_code']]) => "unknown town code {$row['psgc_code']}",
-                $row['document_kind'] !== FinanceDocumentKind::ExecutiveSummary->value => "document_kind {$row['document_kind']} is not read; the Executive Summary is the only source of figures (D49)",
+                $row['document_kind'] !== FinanceDocumentKind::ExecutiveSummary->value => "document_kind {$row['document_kind']} is not read; the Executive Summary is the only source of figures",
                 $document === null || ! $document['available'] => 'no available document for this town, report year, and kind in documents.csv',
                 $document['sha256'] !== $row['document_sha256'] => 'document_sha256 does not match documents.csv',
                 ! isset($codes[$row['line_code']]) => "unknown line_code {$row['line_code']}",

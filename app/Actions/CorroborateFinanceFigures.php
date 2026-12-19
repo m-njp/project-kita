@@ -19,7 +19,7 @@ use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Signs off parsed figures only when independent evidence agrees (D45, D47). Everything else stays Pending for a person.
+ * Signs off parsed figures only when independent evidence agrees. Everything else stays Pending for a person.
  *
  * - Two reports: a year's own Executive Summary and the next one print the same amount, or amounts at most ₱1.00
  *   apart, for the same line, basis and definition. The later report prevails and the note records any difference;

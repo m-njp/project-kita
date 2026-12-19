@@ -52,7 +52,7 @@ final class ReviewFinanceFigures
         $figures = FinanceFigure::query()
             ->where('municipality_id', $town->id)
             ->whereIn('public_id', $ids)
-            // A figure published on the automatic checks alone waits for a person as a Pending one does (D55).
+            // A figure published on the automatic checks alone waits for a person as a Pending one does.
             ->where(fn (Builder $query) => $query->where('status', FinanceFigureStatus::Pending)
                 ->orWhere(fn (Builder $automatic) => $automatic->where('status', FinanceFigureStatus::Verified)->where('verification', FinanceVerification::Automatic)))
             ->where(fn (Builder $query) => $query->whereHas('document', fn (Builder $document) => $document->where('fiscal_year', $year))

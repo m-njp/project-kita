@@ -1,4 +1,4 @@
-// Labels and token dots shared by the Capitol and public registry screens (D40, metrics.md M32).
+// Labels and token dots shared by the Capitol and public registry screens (metrics.md M32).
 export const BUSINESS_STATUS_DOTS: Record<string, string> = {
     new: 'bg-status-new',
     renewed: 'bg-status-renewed',

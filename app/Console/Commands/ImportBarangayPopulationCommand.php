@@ -9,7 +9,7 @@ use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
 
 /**
- * The CSV is the source of truth for barangay population (data/barangays/README.md).
+ * The CSV is the source of truth for barangay population (docs/reference/data-sources.md#barangay-population).
  * Nothing is written when any row is invalid.
  */
 #[Signature('barangays:import {--path=data/barangays/tuguegarao-population.csv : CSV file, relative to the project root}')]

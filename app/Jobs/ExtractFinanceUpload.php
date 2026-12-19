@@ -27,7 +27,7 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Throwable;
 
-/** Reads one uploaded report with tools/coa (`cli.py upload`), never the repository-wide extraction (D34). */
+/** Reads one uploaded report with tools/coa (`cli.py upload`), never the repository-wide extraction. */
 final class ExtractFinanceUpload implements ShouldBeUnique, ShouldQueue
 {
     use Queueable;

@@ -16,7 +16,7 @@ use App\Http\Controllers\TranscriptionController;
 use App\Http\Controllers\WishController;
 use Illuminate\Support\Facades\Route;
 
-// Public pages need no login and never receive admin fields (privacy-rules.md, P8).
+// Public pages need no login and never receive admin fields (privacy.md, P8).
 Route::get('/', HomeController::class)->name('home');
 
 Route::name('public.')->group(function () {

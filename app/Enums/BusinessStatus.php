@@ -9,7 +9,7 @@ enum BusinessStatus: string
     case NotRenewed = 'not_renewed';
     case Closed = 'closed';
 
-    /** Active in a year means new or renewed (database.md, business_years status rules). */
+    /** Active in a year means new or renewed (docs/06-database.md, "business_years"). */
     public function isActive(): bool
     {
         return $this === self::New || $this === self::Renewed;

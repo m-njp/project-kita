@@ -22,7 +22,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Findings by municipality and report year from the Executive Summary (data/towns/finances/issues, D49). Errors and
+ * Findings by municipality and report year from the Executive Summary (data/towns/finances/issues). Errors and
  * warnings count; of the informational notes only "between reports" ones do, such as a later report restating a year.
  */
 final class ReportDifferencesQuery

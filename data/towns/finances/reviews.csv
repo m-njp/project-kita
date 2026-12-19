@@ -144,9 +144,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201501000,2024,executive_summary,budget.obligations_current,2023,actual,180640120.90,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
 0201501000,2024,executive_summary,budget.obligations_current,2024,actual,178935924.38,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
 0201501000,2024,executive_summary,performance.expenses,2023,actual,163123633.50,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201501000,2024,executive_summary,performance.expenses,2024,actual,179307711.01,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201501000,2024,executive_summary,performance.expenses,2024,actual,179307711.01,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201501000,2024,executive_summary,performance.revenue,2023,actual,186633272.63,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201501000,2024,executive_summary,performance.revenue,2024,actual,196960688.39,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201501000,2024,executive_summary,performance.revenue,2024,actual,196960688.39,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201501000,2024,executive_summary,position.assets,2023,actual,591208705.39,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201501000,2024,executive_summary,position.assets,2024,actual,685692766.17,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201501000,2024,executive_summary,position.equity,2023,actual,475593190.00,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
@@ -160,9 +160,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201501000,2025,executive_summary,budget.obligations_current,2024,actual,178935924.38,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201501000,2025,executive_summary,budget.obligations_current,2025,actual,274472956.35,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201501000,2025,executive_summary,performance.expenses,2024,actual,179307711.01,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201501000,2025,executive_summary,performance.expenses,2025,actual,207388786.09,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201501000,2025,executive_summary,performance.expenses,2025,actual,207388786.09,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201501000,2025,executive_summary,performance.revenue,2024,actual,196960688.39,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201501000,2025,executive_summary,performance.revenue,2025,actual,235214818.90,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201501000,2025,executive_summary,performance.revenue,2025,actual,235214818.90,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201501000,2025,executive_summary,position.assets,2024,actual,685692766.17,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201501000,2025,executive_summary,position.assets,2025,actual,863312564.59,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201501000,2025,executive_summary,position.equity,2024,actual,491781259.72,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -325,9 +325,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201502000,2023,executive_summary,position.liabilities,2022,actual,43115849.46,verified,2026-11-13,"Corroborated: the 2022 and 2023 COA reports print the same amount",corroborated
 0201502000,2023,executive_summary,position.liabilities,2023,actual,39302987.01,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201502000,2024,executive_summary,performance.expenses,2023,actual,197033423.92,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201502000,2024,executive_summary,performance.expenses,2024,actual,201010574.32,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201502000,2024,executive_summary,performance.expenses,2024,actual,201010574.32,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201502000,2024,executive_summary,performance.revenue,2023,actual,201133940.76,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201502000,2024,executive_summary,performance.revenue,2024,actual,224744176.27,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201502000,2024,executive_summary,performance.revenue,2024,actual,224744176.27,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201502000,2024,executive_summary,position.assets,2023,actual,540446380.30,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201502000,2024,executive_summary,position.equity,2023,actual,501143393.29,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201502000,2024,executive_summary,position.equity,2024,actual,529465254.30,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -466,9 +466,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201503000,2023,executive_summary,position.liabilities,2022,actual,141110247.72,verified,2026-11-13,"Corroborated: the 2022 and 2023 COA reports print the same amount",corroborated
 0201503000,2023,executive_summary,position.liabilities,2023,actual,104885229.09,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201503000,2024,executive_summary,performance.expenses,2023,actual,210726397.99,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201503000,2024,executive_summary,performance.expenses,2024,actual,229812731.98,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201503000,2024,executive_summary,performance.expenses,2024,actual,229812731.98,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201503000,2024,executive_summary,performance.revenue,2023,actual,219341779.03,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201503000,2024,executive_summary,performance.revenue,2024,actual,232465478.52,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201503000,2024,executive_summary,performance.revenue,2024,actual,232465478.52,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201503000,2024,executive_summary,position.assets,2023,actual,665851165.88,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201503000,2024,executive_summary,position.assets,2024,actual,708215088.82,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201503000,2024,executive_summary,position.equity,2023,actual,560965936.79,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
@@ -476,9 +476,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201503000,2024,executive_summary,position.liabilities,2023,actual,104885229.09,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201503000,2024,executive_summary,position.liabilities,2024,actual,132296194.81,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201503000,2025,executive_summary,performance.expenses,2024,actual,229812731.98,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201503000,2025,executive_summary,performance.expenses,2025,actual,259606702.37,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201503000,2025,executive_summary,performance.expenses,2025,actual,259606702.37,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201503000,2025,executive_summary,performance.revenue,2024,actual,232465478.52,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201503000,2025,executive_summary,performance.revenue,2025,actual,271508545.87,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201503000,2025,executive_summary,performance.revenue,2025,actual,271508545.87,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201503000,2025,executive_summary,position.assets,2024,actual,708215088.82,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201503000,2025,executive_summary,position.assets,2025,actual,711924194.07,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201503000,2025,executive_summary,position.equity,2024,actual,575918894.01,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -754,9 +754,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201505000,2024,executive_summary,position.liabilities,2023,actual,255434202.81,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201505000,2024,executive_summary,position.liabilities,2024,actual,285971479.38,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201505000,2025,executive_summary,performance.expenses,2024,actual,327555143.57,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201505000,2025,executive_summary,performance.expenses,2025,actual,381876056.60,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 2; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201505000,2025,executive_summary,performance.expenses,2025,actual,381876056.60,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 2",automatic
 0201505000,2025,executive_summary,performance.revenue,2024,actual,337806539.43,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201505000,2025,executive_summary,performance.revenue,2025,actual,388606216.64,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 2; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201505000,2025,executive_summary,performance.revenue,2025,actual,388606216.64,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 2",automatic
 0201505000,2025,executive_summary,position.assets,2024,actual,1233026327.51,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201505000,2025,executive_summary,position.assets,2025,actual,1148885245.05,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201505000,2025,executive_summary,position.equity,2024,actual,947054848.13,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -1114,9 +1114,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201507000,2024,executive_summary,position.liabilities,2023,actual,90052509.27,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201507000,2024,executive_summary,position.liabilities,2024,actual,70218292.50,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201507000,2025,executive_summary,performance.expenses,2024,actual,172468136.15,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201507000,2025,executive_summary,performance.expenses,2025,actual,185715792.72,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201507000,2025,executive_summary,performance.expenses,2025,actual,185715792.72,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201507000,2025,executive_summary,performance.revenue,2024,actual,174113508.33,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201507000,2025,executive_summary,performance.revenue,2025,actual,202037512.04,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201507000,2025,executive_summary,performance.revenue,2025,actual,202037512.04,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201507000,2025,executive_summary,position.assets,2024,actual,404836231.62,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201507000,2025,executive_summary,position.assets,2025,actual,433663318.59,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201507000,2025,executive_summary,position.equity,2024,actual,334617939.12,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -1289,9 +1289,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201508000,2024,executive_summary,position.liabilities,2023,actual,77928551.30,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201508000,2024,executive_summary,position.liabilities,2024,actual,85306318.64,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201508000,2025,executive_summary,performance.expenses,2024,actual,190034713.38,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201508000,2025,executive_summary,performance.expenses,2025,actual,196598582.68,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201508000,2025,executive_summary,performance.expenses,2025,actual,196598582.68,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201508000,2025,executive_summary,performance.revenue,2024,actual,190870554.15,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201508000,2025,executive_summary,performance.revenue,2025,actual,219169697.02,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201508000,2025,executive_summary,performance.revenue,2025,actual,219169697.02,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201508000,2025,executive_summary,position.assets,2024,actual,391733110.53,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201508000,2025,executive_summary,position.assets,2025,actual,525825627.15,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201508000,2025,executive_summary,position.equity,2024,actual,306426791.89,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -1448,9 +1448,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201509000,2024,executive_summary,position.liabilities,2023,actual,200270986.18,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201509000,2024,executive_summary,position.liabilities,2024,actual,241852995.43,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201509000,2025,executive_summary,performance.expenses,2024,actual,234565948.16,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201509000,2025,executive_summary,performance.expenses,2025,actual,237270144.54,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201509000,2025,executive_summary,performance.expenses,2025,actual,237270144.54,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201509000,2025,executive_summary,performance.revenue,2024,actual,236422260.82,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201509000,2025,executive_summary,performance.revenue,2025,actual,272413038.35,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201509000,2025,executive_summary,performance.revenue,2025,actual,272413038.35,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201509000,2025,executive_summary,position.assets,2024,actual,889452724.16,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201509000,2025,executive_summary,position.assets,2025,actual,926134530.09,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201509000,2025,executive_summary,position.equity,2024,actual,647599728.73,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -1593,9 +1593,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201510000,2024,executive_summary,position.liabilities,2023,actual,98698694.71,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201510000,2024,executive_summary,position.liabilities,2024,actual,91067342.63,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201510000,2025,executive_summary,performance.expenses,2024,actual,147580506.66,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201510000,2025,executive_summary,performance.expenses,2025,actual,167842641.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md; printed change-column discrepancies retained",automatic
+0201510000,2025,executive_summary,performance.expenses,2025,actual,167842641.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; printed change-column discrepancies retained",automatic
 0201510000,2025,executive_summary,performance.revenue,2024,actual,159447568.34,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201510000,2025,executive_summary,performance.revenue,2025,actual,187828643.63,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md; printed change-column discrepancies retained",automatic
+0201510000,2025,executive_summary,performance.revenue,2025,actual,187828643.63,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; printed change-column discrepancies retained",automatic
 0201510000,2025,executive_summary,position.assets,2024,actual,487535269.65,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201510000,2025,executive_summary,position.assets,2025,actual,524628848.94,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201510000,2025,executive_summary,position.equity,2024,actual,396467927.02,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -1758,9 +1758,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201511000,2024,executive_summary,position.liabilities,2023,actual,62449795.56,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201511000,2024,executive_summary,position.liabilities,2024,actual,141654883.40,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201511000,2025,executive_summary,performance.expenses,2024,actual,202991876.59,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201511000,2025,executive_summary,performance.expenses,2025,actual,201769845.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201511000,2025,executive_summary,performance.expenses,2025,actual,201769845.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201511000,2025,executive_summary,performance.revenue,2024,actual,201120864.71,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201511000,2025,executive_summary,performance.revenue,2025,actual,230137431.32,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201511000,2025,executive_summary,performance.revenue,2025,actual,230137431.32,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201511000,2025,executive_summary,position.assets,2024,actual,471286465.31,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201511000,2025,executive_summary,position.assets,2025,actual,517376500.72,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201511000,2025,executive_summary,position.equity,2024,actual,329631581.91,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -2262,9 +2262,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201514000,2024,executive_summary,position.liabilities,2023,actual,115353922.04,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201514000,2024,executive_summary,position.liabilities,2024,actual,117561250.15,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201514000,2025,executive_summary,performance.expenses,2024,actual,275147690.80,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201514000,2025,executive_summary,performance.expenses,2025,actual,332645167.36,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201514000,2025,executive_summary,performance.expenses,2025,actual,332645167.36,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201514000,2025,executive_summary,performance.revenue,2024,actual,315854775.67,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201514000,2025,executive_summary,performance.revenue,2025,actual,370487142.12,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201514000,2025,executive_summary,performance.revenue,2025,actual,370487142.12,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201514000,2025,executive_summary,position.assets,2024,actual,703420002.05,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201514000,2025,executive_summary,position.assets,2025,actual,775873411.14,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201514000,2025,executive_summary,position.equity,2024,actual,585858751.90,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -2525,8 +2525,8 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201516000,2024,executive_summary,position.equity,2024,actual,824420206.51,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201516000,2024,executive_summary,position.liabilities,2023,actual,481316373.01,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201516000,2024,executive_summary,position.liabilities,2024,actual,560035536.88,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201516000,2025,executive_summary,performance.expenses,2025,actual,430119457.63,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
-0201516000,2025,executive_summary,performance.revenue,2025,actual,459266139.43,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201516000,2025,executive_summary,performance.expenses,2025,actual,430119457.63,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
+0201516000,2025,executive_summary,performance.revenue,2025,actual,459266139.43,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201516000,2025,executive_summary,position.assets,2024,actual,1384455743.39,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201516000,2025,executive_summary,position.assets,2025,actual,1338002678.56,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201516000,2025,executive_summary,position.equity,2024,actual,824420206.51,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -2677,9 +2677,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201517000,2024,executive_summary,position.liabilities,2023,actual,91976198.99,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201517000,2024,executive_summary,position.liabilities,2024,actual,123343913.70,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201517000,2025,executive_summary,performance.expenses,2024,actual,210239294.53,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201517000,2025,executive_summary,performance.expenses,2025,actual,243250741.42,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201517000,2025,executive_summary,performance.expenses,2025,actual,243250741.42,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201517000,2025,executive_summary,performance.revenue,2024,actual,225463816.44,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201517000,2025,executive_summary,performance.revenue,2025,actual,261644326.15,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201517000,2025,executive_summary,performance.revenue,2025,actual,261644326.15,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201517000,2025,executive_summary,position.assets,2024,actual,718101415.36,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201517000,2025,executive_summary,position.assets,2025,actual,763304231.56,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201517000,2025,executive_summary,position.equity,2024,actual,594757501.66,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -2828,9 +2828,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201518000,2024,executive_summary,position.liabilities,2023,actual,42985830.37,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201518000,2024,executive_summary,position.liabilities,2024,actual,60920461.88,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201518000,2025,executive_summary,performance.expenses,2024,actual,151420645.66,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201518000,2025,executive_summary,performance.expenses,2025,actual,161991617.10,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201518000,2025,executive_summary,performance.expenses,2025,actual,161991617.10,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201518000,2025,executive_summary,performance.revenue,2024,actual,162032469.53,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201518000,2025,executive_summary,performance.revenue,2025,actual,188941423.43,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201518000,2025,executive_summary,performance.revenue,2025,actual,188941423.43,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201518000,2025,executive_summary,position.assets,2024,actual,454404622.63,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201518000,2025,executive_summary,position.assets,2025,actual,492400164.62,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201518000,2025,executive_summary,position.equity,2024,actual,393484160.75,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -3418,9 +3418,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201522000,2024,executive_summary,position.liabilities,2023,actual,78675120.61,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201522000,2024,executive_summary,position.liabilities,2024,actual,208731054.53,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201522000,2025,executive_summary,performance.expenses,2024,actual,191838246.97,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201522000,2025,executive_summary,performance.expenses,2025,actual,200562695.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201522000,2025,executive_summary,performance.expenses,2025,actual,200562695.71,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201522000,2025,executive_summary,performance.revenue,2024,actual,185873426.12,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201522000,2025,executive_summary,performance.revenue,2025,actual,219190155.81,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201522000,2025,executive_summary,performance.revenue,2025,actual,219190155.81,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201522000,2025,executive_summary,position.assets,2024,actual,688256455.45,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201522000,2025,executive_summary,position.assets,2025,actual,716562118.69,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201522000,2025,executive_summary,position.equity,2024,actual,479525400.92,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -3573,9 +3573,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201523000,2024,executive_summary,position.liabilities,2023,actual,206187234.93,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201523000,2024,executive_summary,position.liabilities,2024,actual,320780153.36,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201523000,2025,executive_summary,performance.expenses,2024,actual,280688253.12,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201523000,2025,executive_summary,performance.expenses,2025,actual,335322877.96,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201523000,2025,executive_summary,performance.expenses,2025,actual,335322877.96,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201523000,2025,executive_summary,performance.revenue,2024,actual,295272894.28,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201523000,2025,executive_summary,performance.revenue,2025,actual,334416612.72,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201523000,2025,executive_summary,performance.revenue,2025,actual,334416612.72,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201523000,2025,executive_summary,position.assets,2024,actual,952354287.24,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201523000,2025,executive_summary,position.assets,2025,actual,965125647.79,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201523000,2025,executive_summary,position.equity,2024,actual,631574133.88,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -3693,8 +3693,8 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201524000,2024,executive_summary,position.equity,2023,actual,265529752.75,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201524000,2024,executive_summary,position.liabilities,2023,actual,33048992.45,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201524000,2025,executive_summary,performance.expenses,2024,actual,100289766.82,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201524000,2025,executive_summary,performance.expenses,2025,actual,99529650.68,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
-0201524000,2025,executive_summary,performance.revenue,2025,actual,132030057.33,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201524000,2025,executive_summary,performance.expenses,2025,actual,99529650.68,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
+0201524000,2025,executive_summary,performance.revenue,2025,actual,132030057.33,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201524000,2025,executive_summary,position.assets,2025,actual,337736797.08,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201524000,2025,executive_summary,position.equity,2025,actual,287794679.11,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201524000,2025,executive_summary,position.liabilities,2025,actual,49942117.97,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
@@ -3832,9 +3832,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201525000,2024,executive_summary,position.liabilities,2023,actual,33566473.16,verified,2026-11-13,"Corroborated: the 2023 and 2024 COA reports print the same amount",corroborated
 0201525000,2024,executive_summary,position.liabilities,2024,actual,77774674.14,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201525000,2025,executive_summary,performance.expenses,2024,actual,139111351.43,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201525000,2025,executive_summary,performance.expenses,2025,actual,158613620.15,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201525000,2025,executive_summary,performance.expenses,2025,actual,158613620.15,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201525000,2025,executive_summary,performance.revenue,2024,actual,161432408.92,verified,2026-11-12,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
-0201525000,2025,executive_summary,performance.revenue,2025,actual,217347074.80,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1; evidence in docs/plan/archive/26-11-12-coa-2025-verification.md",automatic
+0201525000,2025,executive_summary,performance.revenue,2025,actual,217347074.80,verified,2026-11-12,"Owner-directed agent PDF review: 2025 amount checked against rendered page 1",automatic
 0201525000,2025,executive_summary,position.assets,2024,actual,379817749.35,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
 0201525000,2025,executive_summary,position.assets,2025,actual,428598617.36,verified,2026-11-14,"Newest year: only the 2025 COA report prints this figure so far; the 2026 report will confirm or restate it",automatic
 0201525000,2025,executive_summary,position.equity,2024,actual,302043075.21,verified,2026-11-13,"Corroborated: the 2024 and 2025 COA reports print the same amount",corroborated
@@ -4476,9 +4476,9 @@ psgc_code,reported_in_year,document_kind,line_code,fiscal_year,basis,value,decis
 0201529000,2024,executive_summary,budget.obligations_current,2023,actual,1170902599.47,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
 0201529000,2024,executive_summary,budget.obligations_current,2024,actual,1249898538.69,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
 0201529000,2024,executive_summary,performance.expenses,2023,actual,1161796111.37,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201529000,2024,executive_summary,performance.expenses,2024,actual,1184642113.21,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201529000,2024,executive_summary,performance.expenses,2024,actual,1184642113.21,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201529000,2024,executive_summary,performance.revenue,2023,actual,1328465373.08,verified,2026-10-28,"Signed off at the project owner's direction on 26-10-28 after the parser's automated checks",automatic
-0201529000,2024,executive_summary,performance.revenue,2024,actual,1465722146.22,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see data/towns/verified-finances-2024.md",automatic
+0201529000,2024,executive_summary,performance.revenue,2024,actual,1465722146.22,verified,2026-10-24,"Matches the audited 2024 financial statements workbook; see docs/reference/data-sources.md#verified-reference-values",automatic
 0201529000,2024,executive_summary,position.assets,2023,actual,4755696722.35,verified,2026-10-29,"Approved at the project owner's direction on 26-10-29 after the 201-cell image check",automatic
 0201529000,2024,executive_summary,position.assets,2024,actual,4909278026.68,verified,2026-10-29,"Approved at the project owner's direction on 26-10-29 after the 201-cell image check",automatic
 0201529000,2024,executive_summary,position.equity,2023,actual,3413695581.03,verified,2026-10-29,"Approved at the project owner's direction on 26-10-29 after the 201-cell image check",automatic

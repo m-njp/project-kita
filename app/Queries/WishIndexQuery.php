@@ -69,7 +69,7 @@ final class WishIndexQuery
             typeName: $type?->name,
             specificBusiness: $specificBusiness,
             wishCount: $query->count(),
-            // Not available until the business registry is loaded (roadmap F3, F4).
+            // Not available until the business registry is loaded.
             registeredCount: null,
         );
     }

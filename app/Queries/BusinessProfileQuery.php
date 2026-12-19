@@ -19,7 +19,7 @@ final class BusinessProfileQuery
     public function get(Business $business, User $viewer): BusinessProfile
     {
         $business->load(['businessType.category', 'barangay.municipality', 'permits', 'documents', 'years:id,business_id,year,status']);
-        // Admin fields and documents: Admins, and Staff of the business's town (P8, D40).
+        // Admin fields and documents: Admins, and Staff of the business's town (P8).
         $seesAdmin = $viewer->can('edit-town', $business->barangay->municipality);
         $place = DB::table('businesses')->where('id', $business->id)
             ->selectRaw('ST_X(location) as lng, ST_Y(location) as lat')->first();

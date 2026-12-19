@@ -142,7 +142,7 @@ return [
 
     'features' => [
         // Only login and logout. Registration, password reset, email verification, two-factor login,
-        // and passkeys are off (decisions.md, D9 and O8). Admin accounts come from the seeder.
+        // and passkeys are off. Admin accounts come from the seeder.
     ],
 
 ];

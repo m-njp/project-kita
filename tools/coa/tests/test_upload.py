@@ -1,5 +1,5 @@
 """An uploaded report is read the same way with or without live progress, runs the same cross-report checks as batch
-extraction when Laravel sends the neighbouring reports, and only a PDF is ever read (D49)."""
+extraction when Laravel sends the neighbouring reports, and only a PDF is ever read."""
 
 import json
 import os

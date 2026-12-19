@@ -30,7 +30,7 @@ const items: NavItem[] = [
 ];
 
 // A slim top line that scrolls away with the page: the Kita lockup, then text links from lg (design.md,
-// "App shell"). Phones keep the bottom bar. No public page links to the Capitol side, not even to its login (decisions.md, D20).
+// "App shell"). Phones keep the bottom bar. No public page links to the Capitol side, not even to its login.
 export default function PublicLayout({ children }: { children: ReactNode }) {
     const { props, url } = usePage();
 

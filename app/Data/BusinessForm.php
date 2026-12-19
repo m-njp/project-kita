@@ -2,7 +2,7 @@
 
 namespace App\Data;
 
-/** Options and limits for the registry form, plus the current values when editing (D40). */
+/** Options and limits for the registry form, plus the current values when editing. */
 final readonly class BusinessForm
 {
     /**

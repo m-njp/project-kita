@@ -113,7 +113,7 @@ it('runs the same number of queries however many businesses there are', function
     expect(count(DB::getQueryLog()))->toBe($few);
 });
 
-it('lists only registry records while simulated records are off (D37, D40)', function () {
+it('lists only registry records while simulated records are off', function () {
     directoryBusiness('Hidden Inn', $this->hotel);
     directoryBusiness('Real Inn', $this->hotel, attributes: ['is_simulated' => false]);
     config(['cagayan.simulated' => false]);

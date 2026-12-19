@@ -7,7 +7,7 @@ use App\Enums\UserRole;
 use App\Models\User;
 
 /**
- * Quick sign in exists only on a local machine (decisions.md, D33). Anywhere else
+ * Quick sign in exists only on a local machine. Anywhere else
  * both methods return nothing, so there is nothing to show and nobody to sign in.
  */
 final class DemoLoginQuery

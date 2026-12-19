@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\Validator;
 
-/** Creates a registry record, or updates the one in the route (D40). Staff only, within their towns. */
+/** Creates a registry record, or updates the one in the route. Staff only, within their towns. */
 final class SaveBusinessRequest extends FormRequest
 {
     private const string PLAIN = 'not_regex:/[\p{Cc}\p{Cf}<>]/u';

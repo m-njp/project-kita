@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\DB;
 use stdClass;
 
 /**
- * Towns and report years with displayed finance figures, counted by review status (D35).
+ * Towns and report years with displayed finance figures, counted by review status.
  * Staff see only their assigned towns.
  */
 final class FinanceReviewListQuery

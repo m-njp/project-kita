@@ -5,7 +5,7 @@ namespace App\Services;
 use App\Models\Business;
 use Illuminate\Database\Query\Builder;
 
-/** Simulated records appear only while CAGAYAN_SIMULATED is on (D37); registry records entered by staff always do (D40). */
+/** Simulated records appear only while CAGAYAN_SIMULATED is on; registry records entered by staff always do. */
 final class BusinessVisibility
 {
     public static function apply(Builder $query, string $alias = 'b'): Builder

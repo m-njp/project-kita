@@ -1,8 +1,8 @@
-# Code owners for Cagayan Business. Roles come from docs/team/workflow.md, "Roles".
+# Code owners for Cagayan Business. Roles come from docs/reference/contributing.md, "Roles".
 #
 # TODO: the team members were not known at kickoff. Every area points to the
 # repository owner for now. Replace each @drSabine with the role owner's GitHub
-# username, and fill in the names in docs/team/workflow.md at the same time.
+# username, and fill in the names in docs/reference/contributing.md at the same time.
 #
 #   Frontend developer ....................... @drSabine
 #   Backend developer ........................ @drSabine
@@ -34,9 +34,9 @@
 /database/seeders/                  @drSabine
 /resources/content/                 @drSabine
 
-# Two reviewers. A mistake here reaches every screen (docs/team/workflow.md).
+# Two reviewers. A mistake here reaches every screen (docs/reference/contributing.md).
 # List two owners on each line. CODEOWNERS asks both for review; the team rule
 # is that both approve before merging.
-/docs/engineering/metrics.md        @drSabine
-/docs/engineering/privacy-rules.md  @drSabine
+/docs/reference/metrics.md          @drSabine
+/docs/reference/privacy.md          @drSabine
 /app/Services/Privacy/              @drSabine
