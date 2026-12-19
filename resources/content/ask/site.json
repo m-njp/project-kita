@@ -1,5 +1,5 @@
 {
-    "about": "Ask Kita knowledge about Kita itself (plan 26-12-06). Each entry describes a public page and names the route it answers from (page) and the file it was written from (based_on). Words in braces are filled from config or the published finance years by ask:index, so limits and years have one source. Entries about outside requirements, such as permits, need source_url, verified_on and verified_by from a team member instead (.claude/rules/content.md).",
+    "about": "Ask Kita knowledge about Kita itself. Each entry describes a public page and names the route it answers from (page) and the file it was written from (based_on). Words in braces are filled from config or the published finance years by ask:index, so limits and years have one source. Entries about outside requirements, such as permits, need source_url, verified_on and verified_by from a team member instead (.claude/rules/content.md).",
     "entries": [
         {
             "id": "kita-about",
@@ -15,7 +15,7 @@
                 "What is this app for?"
             ],
             "page": "home",
-            "based_on": "docs/product/kita-abstract.md"
+            "based_on": "docs/01-system-overview.md"
         },
         {
             "id": "kita-privacy",
@@ -28,7 +28,7 @@
                 "Who can see owner details?"
             ],
             "page": "home",
-            "based_on": "docs/product/kita-abstract.md"
+            "based_on": "docs/01-system-overview.md"
         },
         {
             "id": "page-home",
@@ -121,7 +121,7 @@
                 "Who checks the data?"
             ],
             "page": "public.sources",
-            "based_on": "docs/product/kita-abstract.md"
+            "based_on": "docs/01-system-overview.md"
         },
         {
             "id": "data-government-not-economy",
@@ -135,7 +135,7 @@
                 "What is the GDP of Tuguegarao?"
             ],
             "page": "public.economic-performance",
-            "based_on": "docs/engineering/metrics.md"
+            "based_on": "docs/reference/metrics.md"
         },
         {
             "id": "page-word-cloud",
@@ -175,7 +175,7 @@
                 "Where do I register my business?"
             ],
             "page": "home",
-            "based_on": "docs/product/kita-abstract.md"
+            "based_on": "docs/01-system-overview.md"
         }
     ]
 }

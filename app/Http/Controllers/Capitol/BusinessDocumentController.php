@@ -13,7 +13,7 @@ use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 final class BusinessDocumentController extends Controller
 {
-    /** Documents are Admin class: Admins, and Staff of the business's town (D40). */
+    /** Documents are Admin class: Admins, and Staff of the business's town. */
     public function __invoke(Request $request, Business $business, BusinessDocument $document, LogRecordView $log): BinaryFileResponse
     {
         abort_unless(BusinessVisibility::allows($business), 404);

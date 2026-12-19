@@ -2,7 +2,7 @@
 
 namespace App\Data;
 
-/** Every Business Category and Business Type with registered counts (D39). Capped, so sorting, filtering and paging are local. */
+/** Every Business Category and Business Type with registered counts. Capped, so sorting, filtering and paging are local. */
 final readonly class BusinessCategories
 {
     /**

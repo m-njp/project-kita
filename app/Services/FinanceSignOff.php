@@ -12,7 +12,7 @@ use DomainException;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Sign-off rules for the finance ledger (D35): one current figure per town, year, line and basis;
+ * Sign-off rules for the finance ledger: one current figure per town, year, line and basis;
  * the latest report wins and a manual correction counts as the latest; nobody signs off their own entry.
  */
 final class FinanceSignOff

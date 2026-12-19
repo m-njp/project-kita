@@ -1,4 +1,4 @@
-// A damped spring solved exactly, so the motion is the same at any frame rate (design.md, "Springs"). Ask Kita alone
+// A damped spring solved exactly, so the motion is the same at any frame rate (design.md, "Motion"). Ask Kita alone
 // may overshoot: `pop` passes its target by about 6% and settles in under half a second; `settle` never passes it.
 
 export type SpringConfig = { stiffness: number; damping: number };

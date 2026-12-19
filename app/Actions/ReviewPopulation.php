@@ -13,7 +13,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Verify or return pending census counts, reviewed independently as finance figures are (D35). A verified count is
+ * Verify or return pending census counts, reviewed independently as finance figures are. A verified count is
  * published into town_facts or barangays in the same transaction, so every map reads it without a rebuild. Nobody
  * reviews a count they entered.
  */

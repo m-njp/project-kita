@@ -64,7 +64,7 @@ it('never sends the point of a home-based business', function () {
         ->assertJsonPath('data.1.location', null);
 });
 
-it('hides simulated records and drops the simulated mark while the flag is off (D37)', function () {
+it('hides simulated records and drops the simulated mark while the flag is off', function () {
     config(['cagayan.simulated' => false]);
 
     $this->getJson(route('public.api.businesses.index'))

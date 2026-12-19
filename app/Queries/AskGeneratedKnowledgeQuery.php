@@ -8,12 +8,12 @@ use stdClass;
 /**
  * Ask Kita entries written from the database at index time, so the index knows every finance line, which governments
  * have figures and the Business Categories without anyone copying them by hand. Public names and coverage only:
- * no amount, no business record, no count of businesses (privacy-rules.md, P16). ask:index rebuilds them, and an
+ * no amount, no business record, no count of businesses (privacy.md, P16). ask:index rebuilds them, and an
  * entry's hash changes whenever its facts do.
  */
 final class AskGeneratedKnowledgeQuery
 {
-    /** COA's Executive Summary headings for each finance line group (design.md, "Executive Summary View"). */
+    /** COA's Executive Summary headings for each finance line group (design.md, "Report Table"). */
     private const array GROUPS = [
         'position' => 'Financial Condition',
         'totals' => 'Results of Operation',

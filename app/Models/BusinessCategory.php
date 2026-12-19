@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 /**
- * An admin-managed sector such as Agriculture or Retail. Every Business Type belongs to exactly one (D39).
+ * An admin-managed sector such as Agriculture or Retail. Every Business Type belongs to exactly one.
  *
  * @property int $id
  * @property string $code

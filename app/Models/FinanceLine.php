@@ -10,7 +10,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * One line of the finance catalog, loaded from data/towns/finances/lines.csv (D35).
+ * One line of the finance catalog, loaded from data/towns/finances/lines.csv.
  *
  * @property int $id
  * @property string $code

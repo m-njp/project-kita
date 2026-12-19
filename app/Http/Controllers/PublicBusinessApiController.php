@@ -7,7 +7,7 @@ use App\Models\Business;
 use App\Queries\PublicBusinessesQuery;
 use Illuminate\Http\JsonResponse;
 
-/** Public read-only API v1 (D51). Every response says whether the records are simulated (P13). */
+/** Public read-only API v1. Every response says whether the records are simulated (P13). */
 final class PublicBusinessApiController extends Controller
 {
     public function index(PublicApiBusinessesRequest $request, PublicBusinessesQuery $query): JsonResponse

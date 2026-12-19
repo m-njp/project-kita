@@ -1,26 +1,32 @@
 ---
 name: design-check
-description: Use before committing a change to pages, components, layouts, CSS, or UI text. Checks the diff against the design system in docs/engineering/design.md (capitalization, writing rules, tokens, type, radius, halftone, states, routes and auth behavior) and reports findings with file and line.
+description: Design review before committing a UI change (pages, components, layouts, CSS or interface text), against docs/reference/design.md, with findings by file and line.
 argument-hint: "[optional file list]"
 ---
 
 # Design Check
 
-Act as the design reviewer for the diff. Review changed screens in their real page and shared component context. Identify the smallest correction that makes the interaction clearer or satisfies a written rule.
+Review the changed screens in their real page and shared component context, and find the smallest correction that makes each interaction clearer or meets a written rule.
 
-- Read `docs/engineering/design.md` and relevant privacy wording. Compare the diff with the latest user correction and the active plan. Check UI copy, approved layout, token colors and sizes, density, type roles, radius, data encoding, and motion. Review visible text in context and flag repeated or unnecessary explanations.
-- Follow every changed control through default, active, disabled, loading, empty and error states that apply. Check its name, keyboard behavior, focus return, tap area, overflow, and contrast. Check portal content separately. Verify the actual desktop and phone layouts in both appearances when the verification phase allows it.
-- Trace page actions through Wayfinder and Inertia. Loaded-data interactions, repeated selection and Back/Forward make zero application requests. Missing datasets use scoped requests and existing caches. Check direct access and the audience's data boundary if navigation or page wiring changed.
-- Report blocking findings with file, line, affected user and smallest fix. Distinguish optional refinements and checks that remain open. Repair blocking findings within the already authorized implementation scope. Keep the review read-only when requested on its own.
+## Read First
 
-## Quick Checklist
+`docs/reference/design.md` ("Working on Existing Screens" and each changed screen's section), `.claude/rules/frontend.md`, the matching path rule (`capitol.md`, `finance.md`) when it applies, the active plan and the owner's latest correction.
 
-Answer each for the changed screen. A "no" is a finding.
+## Walk Every Changed Screen
 
-1. Can a first-time reader say what the screen answers without a key, legend or helper line?
-2. Is every status in words, and every cell filled (`0` for a real zero, N/A for missing)?
-3. Does it reuse the shared pieces listed in `/ui-builder`, with no copied markup?
-4. Are unused imports, props and branches gone (`npm run check` reports none)?
-5. Does each link or row open the right place, and return focus when closed?
-6. Is `design.md` updated where an owner correction replaced a rule?
-7. Is the dev server serving the changed files, and is what was not checked written in the plan?
+1. **Copy:** Title Case and sentence case, one-name titles, no em dashes, en dashes or middots, no text that repeats a heading, label, placeholder or button, and privacy wording from `privacy.md`.
+2. **Look:** token colors and sizes, type roles, 2px radius, density tokens, halftone for map values, motion from the motion tokens, and the approved layout kept.
+3. **States:** every changed control through default, active, disabled, loading, empty and error; every data view through loading, empty, not available, hidden and error, with a filled cell for each (`0` or N/A).
+4. **Access:** accessible name, keyboard path, focus return, tap area, overflow, contrast, and portal content checked on its own.
+5. **Requests:** page actions trace through Wayfinder and Inertia. Loaded-data interactions, repeated selection and Back/Forward make zero application requests; missing datasets use scoped requests and existing caches. When navigation or wiring changed, check direct access and the audience's data boundary.
+6. **Reuse:** the shared pieces listed in `/ui-builder`, with no copied markup, and no unused imports, props or branches (`npm run check` reports none).
+7. **Seen in the app:** desktop and phone, light and dark, when the verification phase allows it; the dev server serves the changed files.
+8. **Docs:** `design.md` updated where an owner correction replaced a rule.
+
+## Report
+
+Blocking findings first, each with file, line, the affected user and the smallest fix; then optional refinements; then the checks still open. Fix blocking findings when they fall inside the change already authorized; a review asked for on its own stays read-only.
+
+## Done When
+
+Every changed screen has a verdict on all eight items, every finding has a file and line, and the checks not run are named.

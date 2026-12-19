@@ -2,7 +2,7 @@
 #
 # Switched off until the server exists: every job skips unless the repository
 # variable DEPLOY_ENABLED is "true". How to turn it on, what the server needs,
-# and how to roll back: docs/engineering/deployment.md.
+# and how to roll back: docs/reference/deployment.md.
 #
 # Runs on a version tag such as v0.3.0, or by hand with a tag name.
 

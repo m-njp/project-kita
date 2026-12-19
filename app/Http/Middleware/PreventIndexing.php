@@ -7,8 +7,8 @@ use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
- * Keeps the admin login out of search engines and out of Referer headers
- * (decisions.md, D20). Not listed in robots.txt, which would reveal the path.
+ * Keeps the admin login out of search engines and out of Referer headers.
+ * Not listed in robots.txt, which would reveal the path.
  */
 final class PreventIndexing
 {

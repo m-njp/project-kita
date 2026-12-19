@@ -1,5 +1,5 @@
 // The one place that decides how a change looks: a green up arrow for a rise, a red down arrow for a fall (design.md,
-// "Executive Summary View"). The colors are the --trend-up and --trend-down tokens. Direction only, never a rating (M26).
+// "Report Table"). The colors are the --trend-up and --trend-down tokens. Direction only, never a rating (M26).
 // Net Income itself carries no mark; a loss reads in parentheses.
 export type Trend = {
     direction: 1 | -1 | 0;

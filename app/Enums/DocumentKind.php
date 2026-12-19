@@ -2,7 +2,7 @@
 
 namespace App\Enums;
 
-/** Documents follow the Tuguegarao new permit list (mvp-scope.md, section 4) plus the BIR COR and Seal Badge. */
+/** Documents follow the Tuguegarao new permit list plus the BIR COR and Seal Badge. */
 enum DocumentKind: string
 {
     case BusinessPermit = 'business_permit';

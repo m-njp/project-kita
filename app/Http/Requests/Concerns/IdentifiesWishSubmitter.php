@@ -8,7 +8,7 @@ use Illuminate\Support\Str;
 /**
  * A respondent is an anonymous browser token in an encrypted, signed, http-only
  * cookie, stored only as its SHA-256 hash, plus a keyed hash of the network
- * address that changes every day (decisions.md, D21). No raw address, name, or
+ * address that changes every day. No raw address, name, or
  * contact is ever stored (P12).
  */
 trait IdentifiesWishSubmitter

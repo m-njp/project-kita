@@ -14,7 +14,7 @@ final class BusinessCategoriesQuery
 {
     public function get(): BusinessCategories
     {
-        // Business records are simulated until a real registry is loaded, so counts show only when the label can too (P13, D37).
+        // Business records are simulated until a real registry is loaded, so counts show only when the label can too (P13).
         $year = config('cagayan.simulated') ? DB::table('stats_area_year')->max('year') : null;
         // Active businesses per type in the latest data year (M1, M28). Counts only, no sales.
         $active = DB::table('stats_area_year')->where('year', $year)->groupBy('business_type_id')

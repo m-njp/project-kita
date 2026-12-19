@@ -20,7 +20,7 @@ final class FinanceReportIssues
     /** Parser warnings that hold sign-off; FinanceKindsTest makes every other warning kind an explicit advisory one. */
     public const array BLOCKING_WARNINGS = ['line_not_found', 'read_by_position'];
 
-    /** Blocking findings a person settles by checking the printed page, so they hold only automatic sign-off (D54). */
+    /** Blocking findings a person settles by checking the printed page, so they hold only automatic sign-off. */
     public const array PERSON_CONFIRMS = ['read_by_position'];
 
     private readonly string $root;

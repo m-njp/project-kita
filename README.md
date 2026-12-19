@@ -1,122 +1,159 @@
-# Cagayan Business
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/kita-logo-reverse.svg">
+    <img src="docs/brand/kita-logo.svg" alt="Kita" width="360">
+  </picture>
+</p>
 
-A map of Cagayan's registered businesses, barangay by barangay, for the Provincial Government of Cagayan.
-Capitol staff log in to explore economic figures and browse the business directory. The public explores the map, gets a start-a-business checklist, and tells the Capitol what businesses their town lacks.
-The MVP covers Tuguegarao City's 49 barangays. Built for the PGC Digital Innovation Challenge 2026.
+<p align="center"><strong>CAGAYAN, SEEN</strong></p>
 
-> **Data.** Boundaries, population and COA government finances are real. There are no simulated business records unless `CAGAYAN_SIMULATED` is true for a presentation, and then every screen that shows them says so. The Tuguegarao City wishes on Economy are sample data and are labeled.
+<p align="center">
+  A map-based platform of audited government finances, census population and registered businesses<br>
+  for the Provincial Government of Cagayan.
+</p>
 
-## Quick start
+<p align="center">
+  <a href="#quick-start">Quick Start</a> &emsp;
+  <a href="INSTALLATION.md">Installation Guide</a> &emsp;
+  <a href="INSTALLATION.md#ask-kita-keys-groq-and-upstash">Ask Kita Keys</a> &emsp;
+  <a href="INSTALLATION.md#commands">Commands</a> &emsp;
+  <a href="INSTALLATION.md#troubleshooting">Troubleshooting</a> &emsp;
+  <a href="docs/README.md">Documentation</a>
+</p>
 
-New to the project? Follow [STARTUP.md](STARTUP.md) from the top. It covers every tool, the PHP extensions, Docker, and the first run.
+---
 
-Already set up:
+## Contents
 
+1. [About Kita](#about-kita)
+2. [Technology Stack](#technology-stack)
+3. [Quick Start](#quick-start)
+4. [Before You Change Anything](#before-you-change-anything)
+5. [Hosting Status](#hosting-status)
+6. [Repository Layout](#repository-layout)
+7. [Documentation](#documentation)
+8. [AI-Assisted Development](#ai-assisted-development)
+
+---
+
+## About Kita
+
+Kita brings together audited local government finances from the Commission on Audit (COA), census population from the Philippine Statistics Authority (PSA), and registered business records, for Cagayan's 29 local government units (LGUs) and 820 barangays. It was built for the PGC Digital Innovation Challenge 2026.
+
+It has two sides:
+
+| Side | Who | What they get |
+| :- | :- | :- |
+| **Public** | Anyone, no login | A province map; audited Income, Expenses and financial condition per LGU, each linked to its source page; a business directory; a business wish form; the Ask Kita question box; a read-only public API |
+| **Capitol workspace** | Super Admin, Admin, Staff | Data entry and review for finance figures, population and business records; dashboards and analytics; community wishes; activity logs |
+
+> **About the data.** Boundaries and population are real. All government finance figures, without exception, come from the audited [COA Annual Audit Reports](https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/), extracted and read by the parser. Business records are simulated for the demonstration, including every business name, location and industry, because no official business registry was available to the developers; they load only when `CAGAYAN_SIMULATED=true`, and every screen that shows them says "Simulated data". The Tuguegarao City wishes on the Economy page are sample data and are labeled.
+
+How it works is described in the [System Technical Overview](docs/01-system-overview.md).
+
+## Technology Stack
+
+| Layer | Technology |
+| :- | :- |
+| Server | PHP 8.3, Laravel 13, Laravel Fortify (login), Laravel Wayfinder (typed routes) |
+| Front end | React 19, TypeScript 5.9, Inertia.js 3, Tailwind CSS 4, shadcn/ui on Radix, MapLibre GL, Recharts |
+| Build | Vite+ (`vp`) 1.4, Node 22 |
+| Database | PostgreSQL 17 with PostGIS 3.5, in Docker |
+| COA parser | Python 3.13, pdfplumber, pypdfium2 |
+| Tests | Pest 4, PHPStan (Larastan), Pint, Node test runner, pytest |
+| External services | Groq and Upstash Vector (Ask Kita, optional), OpenFreeMap (basemap, optional) |
+| Hosting | Runs locally; Laravel Cloud planned, postponed |
+
+Exact versions are in [Technology Stack](docs/02-technology-stack.md).
+
+## Quick Start
+
+For a machine that already has every [prerequisite](INSTALLATION.md#prerequisites), with Docker Desktop running:
+
+```powershell
+git clone https://github.com/m-njp/cagayan-central-businesses.git
 ```
-composer db:up
+
+```powershell
+cd cagayan-central-businesses
+```
+
+```powershell
+composer setup
+```
+
+```powershell
 composer dev
 ```
 
-Open http://localhost:8000/staff-sign-in and press a demo role button (Super Admin, Admin, or Staff). The buttons exist only while `APP_ENV=local`; accounts come from the `DEMO_*` lines in your `.env` (decisions.md, D33).
+Open http://localhost:8000. The workspace login is at http://localhost:8000/staff-sign-in, with quick sign-in buttons for each role on a local machine. The [Installation Guide](INSTALLATION.md) explains these commands step by step: prerequisites, configuration, the Ask Kita keys, signing in, data, tests, every command and troubleshooting.
 
-## Every day
+## Before You Change Anything
+
+Read these rules once. The Git hooks enforce most of them.
+
+1. **Work on a branch.** `main` is production and `staging` is development. Start from `staging`:
+
+   ```powershell
+   git switch staging
+   ```
+
+   ```powershell
+   git pull --ff-only
+   ```
+
+   ```powershell
+   git switch -c feat/short-description
+   ```
+
+   Use the prefix `feat`, `bug`, `data`, `docs` or `chore`. Work reaches `staging` through a pull request and `main` only through a release.
+2. **Never commit secrets.** `.env`, API keys, tokens and passwords stay out of Git. A new setting goes in `.env.example` with a safe default and a comment.
+3. **Never skip the hooks.** A refused commit or push names the failed check and its fix. `--no-verify` and force pushes to shared branches are not used.
+4. **A merged migration stays as it is.** Schema changes go in a new migration.
+5. **Business sales never leave the server one business at a time.** Every sales figure goes through the privacy guard ([Privacy Rules](docs/reference/privacy.md)).
+6. **Thresholds live in `config/cagayan.php`,** never as literals in PHP, SQL or React.
+7. **Read the standard for the area first:** [Backend](docs/reference/backend.md), [Frontend](docs/reference/frontend.md), [Design](docs/reference/design.md), [Metrics](docs/reference/metrics.md), [Testing](docs/reference/testing.md).
+8. **Keep the database volume.** Never run `docker compose down -v` or `docker volume rm`; they delete the database. Use `docker compose stop`.
+
+Branches, commits, pull requests and releases are described in [Contributing](docs/reference/contributing.md).
+
+## Hosting Status
+
+The system was planned for deployment on Laravel Cloud. Deployment was postponed due to the time constraints of the competition, and the system currently runs on developer machines with its database in Docker. The prepared Laravel Cloud setup is kept in [Deployment Plan](docs/reference/deployment.md).
+
+Before the system goes public, remove the local quick sign-in and the demo accounts, as listed in [Quick sign-in is for local development only](INSTALLATION.md#quick-sign-in-is-for-local-development-only).
+
+## Repository Layout
 
 ```
-git switch staging
-git pull --ff-only
-git switch -c feat/home-animations
-composer db:up
-composer dev
+app/            Laravel code: controllers, requests, Queries, Actions, Services, Data objects, models
+config/         Configuration; config/cagayan.php holds every product threshold
+database/       Migrations, seeders, factories, metric SQL
+data/           Source data: boundaries, census, COA reports and parsed finance CSVs
+resources/      React pages and components, CSS tokens, content, fonts
+routes/         web, public, capitol and api routes
+tests/          Pest and Node tests
+tools/coa/      Python COA parser
+docs/           Technical documentation and brand assets
+.githooks/      Commit and push checks
+.github/        CI, pull request and issue templates
 ```
 
-`main` is production and `staging` is development. Every task is a branch inside `staging` (`feat/...`, `bug/...`) that merges back into `staging`. The project skills cover commits and pull requests, and Git hooks check every commit and push. [Team workflow](docs/team/workflow.md).
+## Documentation
 
-## Commands
-
-| Command | What it does |
+| Deliverable | Where |
 | :- | :- |
-| `composer setup` | First-time setup. Safe to rerun. |
-| `composer dev` | Runs the app at http://localhost:8000 with live reload. |
-| `composer ci:check` | Everything CI checks: front end format and lint, TypeScript, PHP format, static analysis, tests. |
-| `php artisan test --compact <file>` | Runs one test file. |
-| `composer lint` | Fixes PHP formatting. |
-| `npm run check:fix` | Fixes front end formatting and lint. |
-| `composer db:up` | Starts the database. |
-| `composer db:reset` | Deletes local data and rebuilds the demo dataset. |
-| `php artisan metrics:refresh` | Rebuilds the summary tables. |
-| `composer doctor` | Checks your machine and the database, with a fix for anything wrong. |
-| `docker compose stop` | Stops the database. Your data stays. |
+| Installation guide | [INSTALLATION.md](INSTALLATION.md) |
+| Documentation index | [docs/](docs/README.md) |
+| System technical overview | [docs/](docs/01-system-overview.md) |
+| System architecture diagram | [System Architecture](docs/05-architecture.md) |
+| Database schema and ERD | [Database Structure](docs/06-database.md), `database/migrations/` |
+| System workflows | [Workflows](docs/07-workflows.md) |
+| Third-party services and licenses | [Third-Party Services](docs/08-third-party.md) |
+| Known limitations | [Known Limitations](docs/09-known-limitations.md) |
+| Engineering standards | [docs/reference/](docs/README.md#engineering-reference) |
+| Contributing workflow | [Contributing](docs/reference/contributing.md) |
 
-## Where things are
+## AI-Assisted Development
 
-```
-app/                    PHP: controllers, queries, actions, services, data objects, models
-config/cagayan.php      Every product threshold
-database/               Migrations, factories, seeders, metric SQL
-data/boundaries/        Barangay and town shapes, with their sources
-compose.yaml, docker/   The database setup, shared by the whole team and CI
-resources/js/           React: pages, layouts, components, hooks
-resources/css/app.css   Tailwind and the design tokens
-routes/                 URLs, split into public and capitol
-tests/                  Pest tests, run on PostGIS
-docs/                   Product, engineering, and team documents
-.claude/                Claude Code rules, skills, and the privacy reviewer
-.githooks/              Checks that run on commit and push
-.github/                CI, deploy, and pull request templates
-```
-
-## Assets
-
-| Asset | Location |
-| :- | :- |
-| Official Kita artwork | [Brand sources](docs/brand/) and [identity sheet](docs/brand/identity.html) |
-| Presentation images | [PNG exports](docs/brand/exports/) |
-| Artwork served by the app | [Public brand files](public/brand/) and [error illustrations](public/brand/errors/) |
-| Browser and device icons | [SVG favicon](public/favicon.svg), [ICO favicon](public/favicon.ico), and [Apple touch icon](public/apple-touch-icon.png) |
-| Geist and Geist Mono | [Font files](resources/fonts/) and [font license](resources/fonts/OFL.txt) |
-| Documentation screenshots | [Screenshots](docs/screenshots/) with the October 23, 2026 Wishes handoff in [light](docs/screenshots/wishes-light.png) and [dark](docs/screenshots/wishes-dark.png) |
-
-Editable source and renders are kept locally in `storage/app/kita-promo/` and `storage/app/kita-pitch/`. Git ignores these folders. See the [promo production plan](docs/plan/active/26-11-05-kita-promo-production.md) and [pitch walkthrough plan](docs/plan/active/26-11-15-kita-pitch-walkthrough.md) for the handoff notes.
-
-## Looking at the database
-
-| Setting | Value |
-| :- | :- |
-| Host | `127.0.0.1` |
-| Port | `5432` (or `DB_PORT` in `.env`) |
-| Database | `cagayan_business` (tests use `cagayan_business_test`) |
-| User | `cagayan` |
-| Password | `secret` |
-
-Use DBeaver or pgAdmin for tables, and QGIS (PostgreSQL connection, then drag the `barangays` table onto the map) to see the shapes.
-
-## Documents
-
-Start here with [setup](STARTUP.md), [shared project instructions](AGENTS.md), and the [team workflow](docs/team/workflow.md).
-
-Product:
-
-- [Product description and MVP scope](docs/product/mvp-scope.md)
-- [Challenge guidelines](docs/product/challenge-guidelines.md)
-
-Engineering:
-
-- [Architecture](docs/engineering/architecture.md): back end structure, performance, rate limiting
-- [Front end](docs/engineering/frontend.md): pages, components, data flow
-- [Design](docs/engineering/design.md): UI and writing rules, tokens
-- [Database](docs/engineering/database.md): schema rules and every table
-- [Metrics](docs/engineering/metrics.md): every number on screen
-- [Privacy rules](docs/engineering/privacy-rules.md)
-- [Testing](docs/engineering/testing.md)
-- [Decisions](docs/engineering/decisions.md)
-- [Deployment](docs/engineering/deployment.md)
-- [Progressive Web App](docs/engineering/pwa.md)
-
-Team:
-
-- [Workflow](docs/team/workflow.md): branches, commits, pull requests, hooks
-- [Roadmap](docs/team/roadmap.md)
-
-Data:
-
-- [Boundary files](data/boundaries/README.md)
+Developers working with a coding agent also follow [AGENTS.md](AGENTS.md), which links the project rules in `.claude/rules/` and the task skills in `.claude/skills/`.

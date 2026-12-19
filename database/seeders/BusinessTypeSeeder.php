@@ -7,9 +7,9 @@ use App\Models\BusinessType;
 use Illuminate\Database\Seeder;
 
 /**
- * Starter list of types a resident would recognize, each under one Business Category (D39). The PSIC section of each
+ * Starter list of types a resident would recognize, each under one Business Category. The PSIC section of each
  * still has to be checked against the PSA classification by the data member
- * (database.md, "business_types").
+ * (docs/06-database.md, "business_types").
  */
 class BusinessTypeSeeder extends Seeder
 {

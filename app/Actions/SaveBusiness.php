@@ -15,7 +15,7 @@ use Illuminate\Support\Str;
 final class SaveBusiness
 {
     /**
-     * Saves a draft or submits for review. Any save of an approved record takes it out of public view until approved again (D40).
+     * Saves a draft or submits for review. Any save of an approved record takes it out of public view until approved again.
      *
      * @param  array<string, mixed>  $input  Validated SaveBusinessRequest input
      */

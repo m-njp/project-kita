@@ -100,7 +100,7 @@ it('never sends the point of a home-based business', function () {
     $this->get(route('public.businesses.show', $this->business))->assertInertia(fn (Assert $page) => $page->where('business.location', null));
 });
 
-it('hides simulated records while the flag is off (D37)', function () {
+it('hides simulated records while the flag is off', function () {
     config(['cagayan.simulated' => false]);
 
     $this->get(route('public.businesses.index', ['town' => config('cagayan.performance.demo_town')]))

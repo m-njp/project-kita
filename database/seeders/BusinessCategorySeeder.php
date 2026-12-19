@@ -6,7 +6,7 @@ use App\Models\BusinessCategory;
 use Illuminate\Database\Seeder;
 
 /**
- * Starter Business Categories (D39). Admins rename, recolor and add categories on the Business Categories page,
+ * Starter Business Categories. Admins rename, recolor and add categories on the Business Categories page,
  * so existing rows are left alone. The data member reviews this list.
  */
 class BusinessCategorySeeder extends Seeder

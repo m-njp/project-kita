@@ -1,4 +1,4 @@
-# Local and CI only: the parser, plus workbook collection (openpyxl), tests (pytest) and formatting (ruff, D50).
+# Local and CI only: the parser, plus workbook collection (openpyxl), tests (pytest) and formatting (ruff).
 -r requirements.txt
 colorama==0.4.6
 et_xmlfile==2.0.0

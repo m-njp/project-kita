@@ -14,7 +14,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 
 /**
- * One government finance figure, parsed from a COA report or entered by hand. Public only once verified (D35).
+ * One government finance figure, parsed from a COA report or entered by hand. Public only once verified.
  *
  * @property int $id
  * @property string $public_id
@@ -76,7 +76,7 @@ class FinanceFigure extends Model
 
     /**
      * The stored COA report behind a signed-off figure, or null when it is pending, entered by hand, not on disk, or
-     * a Capitol upload, whose file stays private (D42).
+     * a Capitol upload, whose file stays private.
      */
     public function publicFile(): ?string
     {

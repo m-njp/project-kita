@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 
 /**
- * Rebuilds every stats_ summary table from the raw records (decisions.md, D7). Each file in
+ * Rebuilds every stats_ summary table from the raw records. Each file in
  * database/sql/metrics/ fills one table; files run in name order, all inside one transaction.
  */
 #[Signature('metrics:refresh')]

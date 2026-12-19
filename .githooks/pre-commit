@@ -37,7 +37,7 @@ run() {
 branch=$(git symbolic-ref --short HEAD 2>/dev/null)
 case "$branch" in
     main | staging)
-        fail "you are on $branch." "git switch staging, git pull --ff-only, git switch -c feat/short-description, then commit there (docs/team/workflow.md)."
+        fail "you are on $branch." "git switch staging, git pull --ff-only, git switch -c feat/short-description, then commit there (docs/reference/contributing.md)."
         ;;
     feat/* | bug/* | data/* | docs/* | chore/*) ;;
     *) warn "branch \"$branch\" does not follow type/short-description (feat, bug, data, docs, chore)." ;;
@@ -66,7 +66,7 @@ printf '%s\n' "$staged" | grep -qx '.gitignore' \
     && warn ".gitignore changed. Check that no needed file is hidden and nothing secret is exposed."
 deps=$(printf '%s\n' "$staged" | grep -E '^(composer\.(json|lock)|package(-lock)?\.json)$' | tr '\n' ' ')
 [ -n "$deps" ] \
-    && warn "dependency files changed: $deps. A new package needs approval and a line in docs/engineering/decisions.md."
+    && warn "dependency files changed: $deps. A new package needs approval and a row in docs/08-third-party.md."
 [ -n "$(git diff --cached --name-only -- compose.yaml docker/)" ] \
     && warn "Docker files changed. The whole team and CI use them: keep the CI image in sync, and tell teammates to run composer db:up after merging."
 

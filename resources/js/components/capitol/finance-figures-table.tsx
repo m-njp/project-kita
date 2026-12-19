@@ -25,7 +25,7 @@ import type {
     FinanceReport,
 } from '@/types/finance';
 
-/** Published on the automatic checks alone: it waits for a person as a Pending figure does (D55). */
+/** Published on the automatic checks alone: it waits for a person as a Pending figure does. */
 function checkedAutomatically(figure: FinanceFigureRow) {
     return figure.status === 'verified' && figure.verification === 'automatic';
 }

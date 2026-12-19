@@ -1,5 +1,5 @@
 {
-    "about": "Ask Kita glossary (plan 26-12-06). Terms and acronyms a question may use, written to match the Government Finances Guide (resources/content/analytics-guide.json) and docs/engineering/metrics.md. aliases are the other names a question may use; a question naming any of them also searches for the term and always gets its definition. Words in braces are filled by ask:index.",
+    "about": "Ask Kita glossary. Terms and acronyms a question may use, written to match the Government Finances Guide (resources/content/analytics-guide.json) and docs/reference/metrics.md. aliases are the other names a question may use; a question naming any of them also searches for the term and always gets its definition. Words in braces are filled by ask:index.",
     "topic": "glossary",
     "section": "Glossary",
     "entries": [

@@ -16,7 +16,7 @@ class FortifyServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        // Login and logout are registered in routes/web.php at the secret path (decisions.md, D20).
+        // Login and logout are registered in routes/web.php at the secret path.
         Fortify::ignoreRoutes();
     }
 

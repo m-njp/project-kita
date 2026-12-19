@@ -8,7 +8,7 @@ use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Builder;
 
 /**
- * The cooldown and edit limits of one anonymous submitter (privacy-rules.md, P12).
+ * The cooldown and edit limits of one anonymous submitter (privacy.md, P12).
  * The wish page and both wish actions read them here, so what the page says
  * and what the server enforces cannot disagree.
  */

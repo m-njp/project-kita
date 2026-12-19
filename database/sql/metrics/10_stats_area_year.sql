@@ -1,4 +1,4 @@
--- stats_area_year: the base grain (database.md). Active means new or renewed; sales count only for active years.
+-- stats_area_year: the base grain (docs/06-database.md, "stats_area_year"). Active means new or renewed; sales count only for active years.
 -- Only approved registry records count (P15).
 delete from stats_area_year;
 

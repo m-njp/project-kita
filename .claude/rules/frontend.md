@@ -4,77 +4,78 @@ paths:
   - "resources/css/**/*.css"
 ---
 
-# Front end rules
+# Front End Rules
 
-Full guides: `docs/engineering/frontend.md` (structure and data) and `docs/engineering/design.md` (look and words).
+Full guides: `docs/reference/frontend.md` (structure and data) and `docs/reference/design.md` (look and words). Start UI work with `/ui-builder` and finish with `/design-check`.
 
-Before editing an existing page, read design.md, "Working on Existing Screens". That section is the canonical record of the user's corrections. Preserve the requested structure, remove copy that repeats a control, and do not restore removed features under a new label.
+Before editing an existing screen, read design.md, "Working on Existing Screens": it records the owner's corrections. Keep the requested structure and add information inside the existing layout. A removed statistic, helper paragraph, legend, modal, map call to action or duplicated control stays removed, under any label.
 
 ## Structure
 
-- **Data comes from props.** No API calls for page data, no Redux, Zustand, React Query, or Axios. Loaded-data filters change the URL through local Inertia history. Scope server requests to missing or stale authorized data.
-- **Pages** in `resources/js/pages/`, folders following the route name (`capitol/barangays/show/index` resolves to `pages/capitol/barangays/show/index.tsx`). Each entry declares props matching its PHP Data object. Page-private sections and hooks live beside it.
-- **Reuse first:** `components/ui/` (shadcn), then `components/`, `hooks/`, `lib/`.
-- **Do not over-split.** Extract a real section or workflow. Keep short private markup inline and skip pass-through wrappers and barrels.
-- **No metric math in the browser.** Format only, with the helpers in `lib/`.
-- **Links and forms use Wayfinder** (`@/routes`, `@/actions`). Never a hard-coded URL. `<Link>` for navigation.
-- **Heavy libraries load lazily** (`React.lazy` for the map and charts) with a skeleton.
-- **Map:** import from `react-map-gl/maplibre`, never the default import. Basemap is OpenFreeMap `positron` with the offline fallback in `frontend.md`, "The map". Map colors come from tokens through `mapColor()`.
-- **Charts:** shadcn's `ChartContainer` (Recharts) with `--chart-*` tokens. Every chart has a table version.
-- **Planned PDF export:** `@react-pdf/renderer`, templates in `resources/js/pdf/`, built only from the page's props, loaded with `import()` on click. Tailwind and shadcn do not work inside a PDF. Show the "Simulated data" label.
-- **The server decides access.** Hiding something in React protects nothing. Public pages never receive admin fields.
-- File names kebab-case. Components PascalCase. Hooks `use-*`.
+- **Pages** live in `resources/js/pages/`, in folders that follow the route name (`capitol/barangays/show/index` is `pages/capitol/barangays/show/index.tsx`). Each entry declares props matching its PHP Data object, with page-private sections and hooks beside it.
+- **Reuse first:** `components/ui/` (shadcn), then `components/`, `hooks/`, `lib/`. Shared Capitol pieces go in `components/capitol`, maps in `components/map`, semantic icons in `lib/icons.ts`, hooks and formatters outside pages.
+- **Split at real sections or workflows.** Short private markup stays inline; pass-through wrappers and barrels are skipped.
+- **The browser formats, the server computes.** Metric math lives in SQL; `lib/` holds the formatters.
+- **Links and forms use Wayfinder** (`@/routes`, `@/actions`) and `<Link>` for navigation, so every URL is generated.
+- **Heavy libraries load lazily** (`React.lazy` for the map and charts) behind a skeleton.
+- **Map:** import from `react-map-gl/maplibre`. Basemap is OpenFreeMap `positron` with the offline fallback in frontend.md, "The map". Map colors come from tokens through `mapColor()`.
+- **Charts:** shadcn's `ChartContainer` (Recharts) with `--chart-*` tokens, and a table version of every chart.
+- **Planned PDF export:** `@react-pdf/renderer`, templates in `resources/js/pdf/`, built from the page's props and loaded with `import()` on click. Tailwind and shadcn stop at the PDF boundary. Show the "Simulated data" label.
+- **The server decides access.** Public pages receive public fields only; hiding something in React protects nothing.
+- **A mutable module cache is read into state.** The React Compiler memoizes a bare read during render, and the screen then never updates (the About the Data bug).
+- File names kebab-case, components PascalCase, hooks `use-*`.
 
-## Look and words
+## Data and the URL
 
-The design system is `docs/engineering/design.md`. Start UI work with `/ui-builder`, finish with `/design-check`.
+- **Page data arrives as props.** Redux, Zustand, React Query and Axios stay out.
+- **Filters and tabs live in the URL, changed through local Inertia history** (frontend.md, "Local Selection Contract"). Sorting, views, loaded-data filters, map selections, geographic breadcrumbs and Back/Forward make zero application requests. Fetch only missing or stale authorized datasets, deduplicated and cached by data identity, never by presentation state.
+- **Maps stay mounted.** Each town dataset is cached; revisiting a town reuses cached census data and geometry; a style change keeps the data and the selection.
+- **Pagination and breadcrumbs** follow the shared contracts in frontend.md across the workspace.
+- **After a write,** the server redirects and the page shows its toast.
 
-Do:
+## Look
 
-- Token classes for every color, space, radius, and motion value (`bg-primary`, `fill-map-3`, `gap-section`, `ease-out-soft`).
-- `type-*` roles. Sans for words, `font-mono tabular-nums` for numbers, `type-label` for small uppercase labels.
-- 2px corners through the `rounded-*` scale. `rounded-full` only for dots, avatars, and round icon buttons.
-- Business Categories render through `CategoryChip` with the `--category-1` to `--category-10` palette (`lib/category-colors.ts`), always beside the category name. It is the one approved non-data hue (D38, D39). Never add a color picker that accepts a typed color or a color package.
-- Halftone dots (`lib/halftone.ts`) for map values: every dot the same size, color depth for the value. Add a key only where the approved screen requires it; Home does not have a legend.
-- **Title Case** for page titles, headings, card titles, buttons, tabs, badges, nav items, form field labels, legend titles, and table headers. **Sentence case** for subtitles, descriptions, body, toasts, errors, and empty states. Proper nouns and acronyms right (Tuguegarao City, Peñablanca, PSA, PSGC).
-- The year and source once per group of figures, never repeated on every row. Numbers right-aligned.
-- Build on the existing layout. Change what was asked, do not redesign a page unasked.
-- Fit additions within their section. Keep form and map in one shared canvas, bound dropdown heights globally, and avoid blank hero padding or vertical overlap.
-- Use one shared icon control for Home map styles. Keep only population, revenue, expenditure, and their relevant sources in the main map panel.
-- Keep Business Type visible by default and reveal Specific Business through its explicit control. Preserve drafts on selection changes; update only the count in the background.
-- Write formal, accurate data and privacy explanations. Keep helper copy only when the control cannot communicate the requirement itself. Underline links without decorative arrows.
-- Every data view: loading, empty, not available, hidden, error. Exact phrases from `docs/engineering/privacy-rules.md`, "Words on screen". Never show hidden or not available as `0`.
-- Phone first, then desktop. Light and dark mode both work.
+- **Tokens for every value:** color, space, radius and motion (`bg-primary`, `fill-map-3`, `gap-section`, `ease-out-soft`). Flat fills only: hex values, palette classes like `bg-blue-500`, gradients, glows and decorative patterns are off the table.
+- **Type:** `type-*` roles; Geist for words, `font-mono tabular-nums` (Geist Mono) for numbers, `type-label` for small uppercase labels. Two fonts in total.
+- **Corners:** 2px through the `rounded-*` scale. `rounded-full` is for dots, avatars and round icon buttons.
+- **Dark mode** uses muted blue slate surfaces that complement the map's river ink blue, lighter than the original near-black, with readable text and control borders.
+- **Halftone dots** (`lib/halftone.ts`) for map values: every dot the same size, color depth carries the value. A key appears only where the approved screen has one; Home has none.
+- **Business Categories** render through `CategoryChip` with the `--category-1` to `--category-10` palette (`lib/category-colors.ts`), always beside the category name. It is the one approved non-data hue; colors come only from that palette.
+- **Color plus words.** A status reads in words, and a place can be picked without the map.
+- **Phone first,** then desktop, in light and dark mode.
 
-Don't:
+## Words
 
-- Em dashes, en dashes, or middots in UI text. Separators (commas, dashes, middots, pipes) in titles and headings.
-- Gradients, glows, decorative patterns, dots as decoration, hex values, or palette classes like `bg-blue-500`.
-- Raw `text-2xl font-bold` where a role exists, a third font, or `rounded-[...]`.
-- A top nav bar on public pages, or the "Simulated data" label added page by page (it comes from the shared layout).
-- Color as the only signal, or a map as the only way to pick a place.
-- Dangling dashboard statistics, suggestion-count badges, numbered form instructions, repeated company examples or privacy assurances, and unrequested legends or zoom hints.
-- More Details modals, Suggest a Business Here on maps, double-click requirements, duplicate style controls, or the extra barangay dropdown.
+- **Title Case** for page titles, headings, card titles, buttons, tabs, badges, nav items, field labels, legend titles and table headers. **Sentence case** for descriptions, body, toasts, errors and empty states. Proper nouns and acronyms right (Tuguegarao City, Peñablanca, PSA, PSGC).
+- **Titles and headings are one name.** No commas, dashes, middots or pipes inside them, and no em dashes, en dashes or middots anywhere in the interface.
+- **Concise copy.** Explanatory text appears only for an action, requirement or consequence the control cannot show itself. Definitions stay in docs, and secondary provenance or dates go in an accessible contextual tooltip.
+- **Formal, accurate wording** for data and privacy, with the exact phrases from `docs/reference/privacy.md`, "Words on screen".
+- **Links are underlined,** without decorative arrows.
+- **The year and source appear once per group of figures,** with numbers right-aligned.
 
-Run `npm run check:fix` after editing. The pre-commit hook runs the lint and TypeScript checks.
+## Tables and Figures
 
-## Repeated UI Corrections
+- **Every table, tab row, filter row and form sits in `components/ui/surface.tsx`** (design.md, "Components"), so `rounded-sm border bg-card` is never hand-rolled.
+- **Figures go in table rows** with years as columns, oldest to newest (design.md, "Dense Data Rule"). Every table uses `components/ui/table.tsx`, which draws the border and column lines. Finance tables add `data-striped` for alternating rows, and section rows are marked `data-plain`. Rows that open something use `RowLink` and `RowChevron`. Density comes from `p-panel`, `px-cell-x`, `py-cell-y` and `h-row`.
+- **Changes show only through `TrendMark`, `ObservationChange` and `lib/trend.ts`** (green up arrow, red down arrow, tokens only). An amount and its change share one tooltip through `Figure withChange`. Any rounded or abbreviated peso figure goes through `ExactAmount`, so hover, focus and tap reveal the exact amount.
+- **Every cell is filled:** `0` for a real zero, N/A for a missing figure. "Not available" and "hidden" never print as `0`.
+- **Every data view handles loading, empty, not available, hidden and error.**
+- **Stacked chart parts** use the one-hue `--map-*` ramp. Charts follow design.md, "Charts", with no synchronized tooltips.
+- **Repeated citations or rows condense into one line** (design.md, "Economic Maps").
+- **Row edit is a pen icon button and toolbar search is a magnifier.** A verified figure in an entry grid is locked behind its pen.
 
-Never build grids of padded figure tiles (one large amount per card with a year and arrow beneath). Figures for the same years go in table rows, years as columns. Every table uses `components/ui/table.tsx`, which draws the border and column lines; only finance tables beside charts add `data-striped` for alternating rows; mark section rows `data-plain`. Rows that open something use `RowLink` and `RowChevron`, never an underlined link. Spacing comes from the density tokens `p-panel`, `px-cell-x`, `py-cell-y`, `h-row`. Stacked chart parts use the one-hue `--map-*` ramp. A short amount and its change share one tooltip through `Figure withChange`. Charts follow design.md, "Finance Charts", with no synchronized tooltips (26-11-03).
+## Shared Pieces and Screens
 
-Show a change only through `TrendMark`, `ObservationChange` and `lib/trend.ts` (green ↑ up, red ↓ down, tokens only). Net Income carries no arrow or color: a loss reads in accounting parentheses (design.md, "Executive Summary View"). Show any rounded or abbreviated peso figure through `ExactAmount` so hover, focus and tap reveal the exact amount. Order year columns oldest to newest. Never read a mutable module cache during render without keeping its result in state: the React Compiler memoizes the read and the screen never updates (the About the Data bug, 26-10-28).
+- **Filter tab rows** use `components/capitol/tab-row.tsx`. **Full-page blur views** use `components/ui/focus-dialog.tsx` (design.md, "Focus Overlay").
+- **Guides** use `components/guide-dialog.tsx`: tabs at the left, one section at a time, and an outlined entry when a link opened it (design.md, "Guides").
+- **Entry placeholders** say what to enter and never look like a stored value. Contextual `FieldHelp` replaces permanent explanations.
+- **Workspace controls** look actionable (Review and Cancel use outlines). Enter Report sits in the right panel, source selection is called Source Report, entry has no Note, and a Reason for Correction appears only when a verified amount changes (design.md, "Capitol Dashboard"). Simplifying presentation keeps session renewal and expiry, profile limits, permission-based destinations and independent review restrictions intact.
+- **Home** has working wish and Economy actions. One icon-only style control sits beside the main town selector; About the Data does without it. The main map panel keeps population, revenue, expenditure and their sources. Form and map share one canvas, dropdown heights are bounded globally, and there is no blank hero padding or vertical overlap.
+- **The wish form updates locally.** Only the optional tally is fetched in the background. Business Type shows by default, and Specific Business appears through its control or when editing an existing company wish. Drafts survive selection changes.
+- **Achievements** keep the original compact hexagonal medals with factual eligibility and labels. Refinements stay within outline, number spacing and alignment.
+- **These stay removed:** dangling dashboard statistics, metric or privacy disclaimers, automatic snapshot captions, chart-size explanations, fallback instructions for removed views, placeholder cards, the protection section, suggestion-count badges, counts beside filter options unless the owner asks, key lines under filters, numbered form instructions, repeated company examples or privacy assurances, unrequested legends or zoom hints, More Details modals, Suggest a Business Here on maps, double-click requirements, duplicate style controls, the extra barangay dropdown, and a top nav bar on public pages. The "Simulated data" label comes from the shared layout.
 
-Check every state of a data panel before reporting it done: province or aggregate, a single town, an empty year, and barangay level. Verify the aggregate in the running app, because it carries the most rows. Never print a run of identical or near-identical citations or rows; condense them into one line (design.md, "Economic Map Cleanup"). The economic maps have no Measure selector, and Net Income reads in parentheses when negative, with no arrow.
+## Before Reporting Done
 
-Public Economy and Capitol Analytics finance open on design.md, "Executive Summary View" (COA's lines as rows, years as columns). Apply "Finance Filters and Business Activity" for the collapsed COA Sources disclosure and "Government Finances Simplification" for the Capitol review table. The shared pagination and breadcrumb contracts in frontend.md apply across the workspace.
-
-Apply the later workspace-controls correction in design.md: actions must look actionable (Review/Cancel use outlines), Enter Report (the report grid, 26-11-03) belongs in the right panel, source selection is called Source Report, and entry has no Note; a Reason for Correction appears only when a verified amount changes. Use contextual FieldHelp instead of permanent explanations. Do not restore shared greeting/clock rows or duplicate Profile in the primary nav. Preserve session renewal/expiry behavior, profile limits, permission-based destinations and independent review restrictions when simplifying presentation.
-
-Sidebar account controls use a single-row Account trigger with Profile and Sign Out in its dropdown. Never show the account name or role in the sidebar; keep the appearance toggle aligned beside the trigger.
-
-## Corrections From "26-11-14"
-
-- Guides use `components/guide-dialog.tsx`: tabs at the left, one section at a time, an outlined entry when a link opened it. Never one long scrolling page.
-- Report Differences is one table per report year with a worded Review column and the year in `WorkspaceFilters`. The owner rejected the municipality by year grid, coloured dots without words, blank cells, counts beside filter options and a key line under the filters.
-- Entry placeholders say what to enter and never look like a stored value.
-- After a rewrite, confirm Vite serves the new file before telling the owner to look (`/ui-builder`, "Verify").
+- Check every state of a data panel: province or aggregate, a single town, an empty year and barangay level. Verify the aggregate in the running app, because it carries the most rows.
+- Run `npm run check`, `npm run types:check` and `npm run build`. Confirm Vite serves the changed file before telling the owner to look (`/ui-builder`, "Verify").

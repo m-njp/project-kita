@@ -15,8 +15,8 @@ import { Spinner } from '@/components/ui/spinner';
 
 const ProvinceMap = lazy(() => import('@/components/map/province-map'));
 
-// Posts to its own URL, not a Wayfinder import, so the secret path never enters the bundle (decisions.md, D20).
-// The demo buttons exist only on a local machine (D33).
+// Posts to its own URL, not a Wayfinder import, so the secret path never enters the bundle.
+// The demo buttons exist only on a local machine.
 export default function Login() {
     const { url, props } = usePage();
 

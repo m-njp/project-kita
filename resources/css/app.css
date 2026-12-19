@@ -22,7 +22,7 @@
     font-display: swap;
 }
 
-/* Design tokens; docs/engineering/design.md, "Tokens", explains each group. */
+/* Design tokens; docs/reference/design.md, "Tokens", explains each group. */
 @theme {
     /* Type. Geist reads well for every citizen, Geist Mono carries figures and labels. */
     --font-sans:

@@ -17,7 +17,7 @@ final class WorkspaceMapQuery
         $census = $town && $drill ? $this->census($town) : null;
         $counts = $this->populations->counts();
         // The map file names the barangays and draws them; the published database count wins over the file's census
-        // value, so a verified count shows without a rebuild (D43).
+        // value, so a verified count shows without a rebuild.
         $barangays = array_map(function (array $feature) use ($census, $counts) {
             $count = $counts[$feature['properties']['psgc_code']] ?? null;
 

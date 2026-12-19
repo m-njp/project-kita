@@ -19,7 +19,7 @@ import type {
 } from '@/types/economic-performance';
 
 /**
- * How a series reads (design.md, "Finance Charts"):
+ * How a series reads (design.md, "Charts"):
  * - lines: separate amounts, such as business taxes; definition changes break the line.
  * - outcome: Income and Expenses as overlapping areas with Net Income as a line over zero (Results of Operation).
  * - bars: amounts compared side by side each year, such as appropriations, allotments and obligations.

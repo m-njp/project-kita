@@ -11,7 +11,7 @@ labels: feature
 
 ## Acceptance checks
 
-<!-- Three to six checks a person can verify by clicking. Take them from docs/product/mvp-scope.md. -->
+<!-- Three to six checks a person can verify by clicking. Take them from docs/03-features.md. -->
 
 - [ ]
 - [ ]

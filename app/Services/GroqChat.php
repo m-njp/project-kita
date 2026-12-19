@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 use RuntimeException;
 
-/** Groq's OpenAI-compatible chat endpoint over plain Http, no package (D52), with a pre-flight token estimate. */
+/** Groq's OpenAI-compatible chat endpoint over plain Http, no package, with a pre-flight token estimate. */
 final class GroqChat
 {
     public function configured(): bool

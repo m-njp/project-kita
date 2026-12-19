@@ -17,7 +17,7 @@ use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 
 /**
- * The changed cells of a report grid, saved as pending proposals (D35). Nothing published changes here: a verified
+ * The changed cells of a report grid, saved as pending proposals. Nothing published changes here: a verified
  * figure stays live until someone else signs off its replacement. The save is refused when any cell changed since the
  * grid was opened, and correcting a verified amount needs a reason.
  */
