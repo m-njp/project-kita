@@ -126,7 +126,7 @@ final class AnalyticsCatalogQuery
         }
         $townIds = array_keys(array_diff_key($ids, [0 => true]));
         $evidence = $this->evidence->get($context['stats']->only($townIds)->flatten(1), $dependencies);
-        // Withheld until signed off (D35); only the fact that a figure awaits review is shown, never its value.
+        // Withheld until signed off; only the fact that a figure awaits review is shown, never its value.
         $pending = FinanceFigure::query()->where('status', FinanceFigureStatus::Pending)->whereIn('municipality_id', $townIds)
             ->get(['municipality_id', 'fiscal_year', 'line_code'])
             ->mapWithKeys(fn (FinanceFigure $figure) => ["{$figure->municipality_id} {$figure->fiscal_year} {$figure->line_code}" => true])->all();

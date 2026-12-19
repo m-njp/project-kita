@@ -254,7 +254,7 @@ final class AskFinanceContextQuery
         return $missing;
     }
 
-    /** The stored report at the cited page, through the same public route the Economy page links (D37). */
+    /** The stored report at the cited page, through the same public route the Economy page links. */
     private function sourceUrl(?string $figureId, ?string $location): ?string
     {
         if ($figureId === null) {

@@ -15,7 +15,7 @@ In Claude Code, /commit prints this template filled in, and /open-pr uses it.
 
 ## Why
 
-<!-- The problem or need behind it. Link the issue, or the section of mvp-scope.md, metrics.md, or privacy-rules.md. -->
+<!-- The problem or need behind it. Link the issue, or the section of 03-features.md, metrics.md, or privacy.md. -->
 
 ## How
 
@@ -37,7 +37,7 @@ In Claude Code, /commit prints this template filled in, and /open-pr uses it.
 <!-- Write "none" where nothing changed. A reviewer reads this section first. -->
 
 - **Database:** <!-- none / new migration / seeder changed (run composer db:reset) -->
-- **Dependencies:** <!-- none / added or upgraded <package> (why, decisions.md line) -->
+- **Dependencies:** <!-- none / added or upgraded <package> (why, 08-third-party.md row) -->
 - **Config, env, and Docker:** <!-- none / new key in config/cagayan.php or .env.example / compose.yaml or docker/ changed -->
 - **.gitignore and public files:** <!-- none / what changed and why -->
 - **Business data and privacy:** <!-- none / yes, see the privacy checklist -->
@@ -51,7 +51,7 @@ In Claude Code, /commit prints this template filled in, and /open-pr uses it.
 ## Who
 
 - **Author:** @
-- **Reviewers:** <!-- area owner; two reviewers if metrics.md, privacy-rules.md, or app/Services/Privacy/ changed -->
+- **Reviewers:** <!-- area owner; two reviewers if metrics.md, privacy.md, or app/Services/Privacy/ changed -->
 
 ## Screenshots
 
@@ -62,9 +62,9 @@ In Claude Code, /commit prints this template filled in, and /open-pr uses it.
 - [ ] Tests added or updated, including privacy cases if business data is touched
 - [ ] `composer ci:check` is green
 - [ ] Loading, empty, not available, hidden, and error states handled
-- [ ] Wording and visuals follow `docs/engineering/design.md` (no em dashes, middots, or title separators, no gradients)
+- [ ] Wording and visuals follow `docs/reference/design.md` (no em dashes, middots, or title separators, no gradients)
 - [ ] "Simulated data" label on every new screen or export with business records
-- [ ] Docs updated: `database.md` for schema, `decisions.md` for packages and decisions, `roadmap.md` status
+- [ ] Docs updated: `06-database.md` for schema, `08-third-party.md` for packages and services, `03-features.md` and `09-known-limitations.md` for features
 
 ### Privacy checklist
 

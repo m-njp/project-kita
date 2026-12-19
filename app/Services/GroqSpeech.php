@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Http;
 use RuntimeException;
 
 /**
- * Groq's OpenAI-compatible speech endpoints over plain Http, no package (D52): Whisper writes a spoken question down,
+ * Groq's OpenAI-compatible speech endpoints over plain Http, no package: Whisper writes a spoken question down,
  * Orpheus reads an answer aloud. A recording is sent once and kept nowhere: PHP deletes the upload when the request
  * ends. Failures throw, and the caller decides what to show.
  */

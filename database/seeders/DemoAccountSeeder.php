@@ -30,7 +30,7 @@ class DemoAccountSeeder extends Seeder
                 continue;
             }
             $user->fill(['name' => $account['name'], 'password' => $account['password']]);
-            // role is never fillable (D9), so it is forced here.
+            // role is never fillable, so it is forced here.
             $user->forceFill([
                 'public_id' => (string) Str::uuid(),
                 'email_verified_at' => now(),

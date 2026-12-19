@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Http;
 use RuntimeException;
 
 /**
- * Upstash Vector over its REST API, no package (D52). The index was created with a hosted embedding model, so
+ * Upstash Vector over its REST API, no package. The index was created with a hosted embedding model, so
  * Upstash embeds the `data` text itself on upsert and on query. Only public knowledge text is ever sent.
  */
 final class UpstashVector

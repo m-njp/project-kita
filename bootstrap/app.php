@@ -22,7 +22,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->encryptCookies(except: ['appearance']);
 
-        // No redirect target for guests. The exception below turns it into a 404 (D20).
+        // No redirect target for guests. The exception below turns it into a 404.
         $middleware->redirectGuestsTo(fn () => null);
 
         $middleware->web(append: [
@@ -33,7 +33,7 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
-        // Guests on a login-only page get a plain 404, not a redirect that reveals the login path (D20).
+        // Guests on a login-only page get a plain 404, not a redirect that reveals the login path.
         $exceptions->map(AuthenticationException::class, fn () => new NotFoundHttpException);
 
         // Every API 404 reads the same, so an answer never reveals that an unapproved record exists (P15).
@@ -42,7 +42,7 @@ return Application::configure(basePath: dirname(__DIR__))
 
         $exceptions->respond(function (Response $response, Throwable $exception, Request $request) {
             $status = $response->getStatusCode();
-            // The public API always answers in JSON (D51), even to a browser address bar. Ask Kita's audio parts answer
+            // The public API always answers in JSON, even to a browser address bar. Ask Kita's audio parts answer
             // with the bare status, which the box reads as "use the browser voice".
             if (in_array($status, [403, 404, 419, 429, 500, 503], true) && ! $request->is('api/*')
                 && ! $request->routeIs('public.spoken-answers.show')

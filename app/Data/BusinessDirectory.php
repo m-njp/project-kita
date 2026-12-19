@@ -2,7 +2,7 @@
 
 namespace App\Data;
 
-/** One page of registered business names with the options their filters need (D39, D40). */
+/** One page of registered business names with the options their filters need. */
 final readonly class BusinessDirectory
 {
     /**

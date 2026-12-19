@@ -15,7 +15,7 @@ const FinancialConditionChart = lazy(
     () => import('@/components/charts/financial-condition-chart'),
 );
 
-// One chart per measure, chosen for how its lines relate (design.md, "Finance Charts").
+// One chart per measure, chosen for how its lines relate (design.md, "Charts").
 const VARIANTS: Record<string, FinanceChartVariant> = {
     totals: 'outcome',
     budget: 'bars',

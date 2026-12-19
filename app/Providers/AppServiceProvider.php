@@ -35,18 +35,18 @@ class AppServiceProvider extends ServiceProvider
         $this->configureRateLimiting();
         $this->guardAdminLoginPath();
 
-        // D9. Checked on the whole Capitol route group (routes/capitol.php).
+        // Checked on the whole Capitol route group (routes/capitol.php).
         Gate::define('capitol', fn (User $user): bool => $user->canEnterWorkspace());
         Gate::define('community-wishes', fn (User $user): bool => $user->isCapitolAdmin());
         // Visitors may type anything into Ask Kita, so its feedback log is read by Admins only (P16).
         Gate::define('answer-feedback', fn (User $user): bool => $user->isCapitolAdmin());
         Gate::define('activity-logs', fn (User $user): bool => $user->canEnterWorkspace() && $user->role === UserRole::SuperAdmin);
-        // D35. Admins sign off finance figures; FinanceSignOff also refuses a figure the reviewer entered.
+        // Admins sign off finance figures; FinanceSignOff also refuses a figure the reviewer entered.
         Gate::define('finance-review', fn (User $user): bool => $user->isCapitolAdmin());
         Gate::define('manage-categories', fn (User $user): bool => $user->isCapitolAdmin());
         Gate::define('edit-town', fn (User $user, Municipality $town): bool => $user->canEnterWorkspace()
             && ($user->isCapitolAdmin() || $user->assignedTowns()->whereKey($town->id)->exists()));
-        // Registry (D40): Staff prepare records for their towns, Admin and Super Admin review them.
+        // Registry: Staff prepare records for their towns, Admin and Super Admin review them.
         Gate::define('add-business', fn (User $user): bool => $user->canEnterWorkspace() && $user->role === UserRole::Staff
             && $user->assignedTowns()->exists());
         Gate::define('edit-business', fn (User $user, Business $business): bool => $user->canEnterWorkspace() && $user->role === UserRole::Staff
@@ -90,7 +90,7 @@ class AppServiceProvider extends ServiceProvider
     }
 
     /**
-     * The example login path is public in the repository, so production refuses to serve it (decisions.md, D20).
+     * The example login path is public in the repository, so production refuses to serve it.
      */
     protected function guardAdminLoginPath(): void
     {

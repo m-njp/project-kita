@@ -1,7 +1,7 @@
 """Keeps every XLSX workbook from browser-downloaded COA Annual Audit Report ZIPs, checked in batches of 15, and copies
 the two statement workbooks into data/towns/financial-statements/ (add-workbooks).
 
-The workbooks are kept as public downloads only; nothing reads their figures (D49)."""
+The workbooks are kept as public downloads only; nothing reads their figures."""
 
 import argparse
 import csv

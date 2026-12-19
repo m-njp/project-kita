@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\DB;
 
 final class ReviewBusiness
 {
-    /** Approval publishes the record and marks the BIR badge when a COR is on file (D40); a return needs a note. */
+    /** Approval publishes the record and marks the BIR badge when a COR is on file; a return needs a note. */
     public function handle(User $reviewer, Business $business, RecordStatus $decision, ?string $note): void
     {
         DB::transaction(function () use ($reviewer, $business, $decision, $note): void {

@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\DB;
 /**
  * The CSV is the source of truth: every run replaces all town facts with the
  * file's rows, so editing the file and rerunning is the whole update process
- * (data/towns/README.md). Nothing is written when any row is invalid.
+ * (docs/reference/data-sources.md#town-figures). Nothing is written when any row is invalid.
  */
 #[Signature('towns:import {--path=data/towns/town-facts.csv : CSV file, relative to the project root}')]
 #[Description('Load population and economic figures for each town from the CSV')]

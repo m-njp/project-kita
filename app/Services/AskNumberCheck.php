@@ -5,7 +5,7 @@ namespace App\Services;
 use App\Data\AskVerificationFacts;
 
 /**
- * Checks the numbers in a model answer against the numbers it was given (D52: the model may do basic math, the server
+ * Checks the numbers in a model answer against the numbers it was given (the model may do basic math, the server
  * verifies it). When structured AskVerificationFacts are supplied, multi-year totals, averages and counts are checked
  * directly against the true ordered SQL series rather than regex slices across interleaved change/rank text.
  */

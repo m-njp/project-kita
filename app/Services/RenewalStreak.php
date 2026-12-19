@@ -4,7 +4,7 @@ namespace App\Services;
 
 /**
  * M33 Renewal Streak: consecutive active years ending in the latest data year. A business's history stops at its
- * first non-renewal or closure (database.md, status rules), so the streak is its row count while it is still active.
+ * first non-renewal or closure (docs/06-database.md, "business_years"), so the streak is its row count while it is still active.
  */
 final class RenewalStreak
 {

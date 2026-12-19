@@ -7,7 +7,7 @@ const CHECKED: Record<NonNullable<FinanceCitation['verification']>, string> = {
 };
 
 /**
- * How the figures behind an amount were checked (D55), for its tooltip. A total that rests on any figure checked
+ * How the figures behind an amount were checked, for its tooltip. A total that rests on any figure checked
  * automatically says so; an amount whose sources carry no method says nothing.
  */
 export function checkedLabel(

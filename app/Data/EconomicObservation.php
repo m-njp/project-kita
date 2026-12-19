@@ -23,7 +23,7 @@ final readonly class EconomicObservation
         public ?array $coverage = null,
         public ?int $restatedIn = null,
         public array $sourceRefs = [],
-        /** Sum of Reporting Towns only: a figure it adds was checked automatically (D55). */
+        /** Sum of Reporting Towns only: a figure it adds was checked automatically. */
         public bool $includesAutomatic = false,
     ) {}
 }

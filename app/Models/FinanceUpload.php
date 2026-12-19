@@ -12,7 +12,7 @@ use Illuminate\Support\Carbon;
 
 /**
  * A COA report uploaded on Capitol Finances and read by the parser on the queue. Its figures enter the ledger as
- * pending, so someone other than the uploader signs them off (D35). The file stays on the private disk.
+ * pending, so someone other than the uploader signs them off. The file stays on the private disk.
  *
  * @property int $id
  * @property string $public_id

@@ -14,7 +14,7 @@ use JsonException;
  * The conversation an answer remembers, sealed by the server: the last turns' questions, a digest of each answer,
  * what each asked for and the offer behind its closing question (so a later "yes" takes the right one). The browser
  * keeps the token and sends it back; it cannot read or tamper with it, and nothing is stored on the server
- * (privacy-rules.md, P16).
+ * (privacy.md, P16).
  */
 final class AskThread
 {

@@ -14,7 +14,7 @@ final readonly class PublicFinanceCitation
         public ?int $page,
         public ?string $location,
         public ?string $url,
-        /** How the figure was checked (D55); null for a whole report. Never who checked it. */
+        /** How the figure was checked; null for a whole report. Never who checked it. */
         public ?string $verification = null,
     ) {}
 }

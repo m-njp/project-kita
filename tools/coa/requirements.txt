@@ -1,5 +1,5 @@
-# What the parser needs to read a PDF, pinned with their dependencies so every machine reads it the same way (D34).
-# Laravel Cloud installs only this file (D50); requirements-dev.txt adds the collection and test tools.
+# What the parser needs to read a PDF, pinned with their dependencies so every machine reads it the same way.
+# Laravel Cloud installs only this file; requirements-dev.txt adds the collection and test tools.
 cffi==2.1.1
 charset-normalizer==3.5.2
 cryptography==50.0.2

@@ -3,7 +3,7 @@
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
-# Tests run on every core (pytest-xdist, D49); add `-n 0` to debug one process.
+# Tests run on every core (pytest-xdist); add `-n 0` to debug one process.
 # The corpus parity run uploads all 348 reports; opt in with `-m corpus`.
 addopts = "-n auto -m 'not corpus'"
 markers = [

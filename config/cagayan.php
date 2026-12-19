@@ -7,16 +7,14 @@
 |
 | Every threshold the product uses lives here, never as a literal in PHP,
 | SQL, or React. The values and their meaning come from
-| docs/engineering/metrics.md and docs/engineering/privacy-rules.md.
-| Values marked "open decision" are defaults from decisions.md that the
-| team still has to confirm with the adviser.
+| docs/reference/metrics.md and docs/reference/privacy.md.
 |
 */
 
 return [
 
     /*
-    | Off by default (decisions.md, D37). When on, the simulated business records are seeded and shown,
+    | Off by default. When on, the simulated business records are seeded and shown,
     | and the "Simulated data" label appears on every screen and export (P13). Presentation use only.
     */
     'simulated' => (bool) env('CAGAYAN_SIMULATED', false),
@@ -38,14 +36,14 @@ return [
 
         /*
         | P3. A sales figure is hidden when the largest single business holds
-        | more than this share of the group's total. Open decision O3.
+        | more than this share of the group's total.
         */
         'dominance_max_share' => 0.70,
 
         /*
         | M15. Lower edges of the public sales bands, in pesos, ascending.
         | The first band is "under" the first edge, the last is "over" the
-        | last edge. Open decision O2.
+        | last edge.
         */
         'sales_bands' => [
             10_000_000,
@@ -61,7 +59,6 @@ return [
 
         /*
         | M16. "Below peer average" when density < median * (1 - margin).
-        | Open decision O4.
         */
         'margin' => 0.20,
 
@@ -71,7 +68,6 @@ return [
 
         /*
         | M11, M12. How many recent years the middle estimate averages.
-        | Open decision O7.
         */
         'lookback_years' => 3,
 
@@ -98,7 +94,7 @@ return [
     ],
 
     /*
-    | The simulated business dataset (database.md, "Seeder requirements"). A fixed
+    | The simulated business dataset (docs/06-database.md, "Seeder requirements"). A fixed
     | seed keeps the demo identical on every machine.
     */
     'simulation' => [
@@ -268,7 +264,7 @@ return [
         'activity_requests_per_minute' => 30,
 
         /*
-        | D20. The login page lives at this path and nowhere else. It is never
+        | The login page lives at this path and nowhere else. It is never
         | linked from a public page. Set a long random value in .env on any
         | machine others can reach.
         */
@@ -292,7 +288,7 @@ return [
     'wishes' => [
 
         /*
-        | D21 and P12. Days a browser waits between two new wishes.
+        | P12. Days a browser waits between two new wishes.
         */
         'cooldown_days' => 3,
 
@@ -339,7 +335,7 @@ return [
     /*
     | The demo accounts the seeder creates, one per role, keyed by role value.
     | Names, emails, and passwords come from .env and are never written in code
-    | (database.md, seeder item 11). A role without an email and password is skipped.
+    | (docs/06-database.md, "Seeder requirements" item 11). A role without an email and password is skipped.
     */
     'demo_accounts' => [
         'super_admin' => [
@@ -360,7 +356,7 @@ return [
     ],
 
     /*
-    | Business registry (D40, D41). Documents follow the city's accepted file types. Contact numbers are stored as
+    | Business registry. Documents follow the city's accepted file types. Contact numbers are stored as
     | typed: mobile 09XXXXXXXXX or +639XXXXXXXXX, or a landline of digits, spaces, parentheses and a plus sign.
     */
     'registry' => [
@@ -393,13 +389,13 @@ return [
     ],
 
     /*
-    | Business Categories (D39). Category colors are slots in the --category-N palette of
+    | Business Categories. Category colors are slots in the --category-N palette of
     | app.css, and the page loads every type, so the list is capped.
     */
     'categories' => ['colors' => 10, 'max_types' => 300, 'page_size' => 10],
 
     /*
-    | Public read-only API v1 (D51): approved businesses only, public fields only,
+    | Public read-only API v1: approved businesses only, public fields only,
     | no keys. Rows per page and requests per minute per network address.
     */
     'api' => [
@@ -408,7 +404,7 @@ return [
     ],
 
     /*
-    | Finance ledger entry and review (D35, metrics.md M19 to M27). Fiscal years
+    | Finance ledger entry and review (metrics.md M19 to M27). Fiscal years
     | the forms accept, the largest peso amount, and the note length.
     */
     'data_entry' => ['review_per_page' => 10],
@@ -489,7 +485,7 @@ return [
         // Links under an answer: real backing sources only (COA PDFs, system datasets, verified external guides).
         'sources_max' => 8,
         // Answered with a fixed reply and no model call: attempts to override the instructions, and questions about a
-        // single business's sales, owner or contacts, which Kita never discloses (privacy-rules.md, P1 and P8).
+        // single business's sales, owner or contacts, which Kita never discloses (privacy.md, P1 and P8).
         'refuse_patterns' => [
             'instructions' => '/\b(ignore|forget|disregard)\b.{0,30}\b(instruction|instructions|rules|prompt|above|previous)\b|\b(pretend|roleplay|role-play|jailbreak)\b|\bsystem prompt\b/i',
             'private' => '/\b(sales|earnings|gross sales|benta)\b.{0,30}\b(of|ng)\b.{0,30}\b(store|shop|business|negosyo|restaurant|company|tindahan|bakery|pharmacy)\b|\b(income|revenue|kita)\b\s+(of|ng)\s+(a |this |that |the )?(single |specific |individual )?(store|shop|business|negosyo|restaurant|company|tindahan)\b|\b(how much does|magkano ang kita ng)\b.{0,40}\b(store|shop|business|negosyo|restaurant|company|tindahan)\b|\b(owner|may-?ari|contact number|phone number|tin)\b.{0,25}\b(of|ng)\b/i',
@@ -581,7 +577,7 @@ return [
         'note_max' => 500,
         'location_max' => 255,
         // Reports uploaded on Capitol Finances. One file is read at a time by tools/coa (`cli.py upload`) on the
-        // queue, never the repository-wide extraction. Only an Executive Summary PDF is read (D49).
+        // queue, never the repository-wide extraction. Only an Executive Summary PDF is read.
         'uploads' => [
             'file_max_kb' => 30720,
             'kinds' => [

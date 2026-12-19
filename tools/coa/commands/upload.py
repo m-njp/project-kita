@@ -85,7 +85,7 @@ def readUpload(
     expectedProvince: str | None = None,
     neighbours: Neighbours | None = None,
 ) -> dict[str, Any]:
-    """Read one Executive Summary PDF. Workbooks and archives are kept as sources, never read (D49)."""
+    """Read one Executive Summary PDF. Workbooks and archives are kept as sources, never read."""
     if fileType(path) != "pdf":
         raise ValueError("Only an Executive Summary PDF can be read; workbooks stay in the source library")
     neighbours = neighbours or Neighbours()

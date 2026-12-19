@@ -27,7 +27,7 @@ export type BusinessMapProps = {
     townCode: string;
     barangay: string | null;
     label: string;
-    // Storefront dots; home-based businesses never carry a point (privacy-rules.md, "Field classes").
+    // Storefront dots; home-based businesses never carry a point (privacy.md, "Field classes").
     businesses?: MapBusiness[];
     highlight?: string | null;
     // The one business this map is about, drawn as a tag with its category icon.
@@ -237,7 +237,7 @@ export default function BusinessMap({
                         draggable={!!onPick}
                         onDragEnd={(event) => pick(event.lngLat)}
                     >
-                        {/* A bordered tag with a pointer, as design.md "Map panel" describes pins. */}
+                        {/* A bordered tag with a pointer, as design.md "Businesses" describes pins. */}
                         <span className="flex flex-col items-center">
                             <span className="flex size-9 items-center justify-center rounded-sm border-2 border-background bg-primary text-primary-foreground shadow-md">
                                 <PinIcon

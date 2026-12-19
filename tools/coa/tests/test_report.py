@@ -88,7 +88,7 @@ LAYOUTS = {
     (2020, "Sta.-Praxedes"): {("position.assets", 2019): "116822544.28", ("performance.expenses", 2020): "58188869.14"},
 }
 
-# Checked to the cent against each town's audited workbook (data/towns/verified-finances-2024.md).
+# Checked to the cent against each town's audited workbook (docs/reference/data-sources.md#verified-reference-values).
 VERIFIED_2024 = {
     "Abulug": ("196960688.39", "179307711.01"),
     "Alcala": ("224744176.27", "201010574.32"),

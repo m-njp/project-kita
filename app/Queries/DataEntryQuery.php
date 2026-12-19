@@ -35,7 +35,7 @@ final class DataEntryQuery
             route('capitol.population.index', absolute: false),
             (clone $population)->where('p.status', 'pending')->count(), $this->date((clone $population)->max('p.updated_at')));
         if ($user->can('manage-categories')) {
-            // Category changes apply on save (D39), so there is nothing pending to count.
+            // Category changes apply on save, so there is nothing pending to count.
             $datasets[] = new DataEntryDataset('categories', 'Business Categories', ['Business Directory', 'Wish Form'], route('capitol.categories.index', absolute: false),
                 null, $this->date(DB::table('business_types')->max('updated_at')));
         }
