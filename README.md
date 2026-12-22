@@ -1,7 +1,5 @@
 > [!IMPORTANT]
 > **This project is officially retired.** This repository is archived as a historical record and receives no further updates, fixes or support.
->
-> Kita won **2nd Runner-Up** in Cagayan's first ever **Digital Innovation Challenge 2026**, with a prize of **PHP 50,000**. The challenge guidelines require winning teams to turn over the system.
 
 <p align="center">
   <picture>
@@ -25,6 +23,20 @@
   <a href="INSTALLATION.md#troubleshooting">Troubleshooting</a> &emsp;
   <a href="docs/README.md">Documentation</a>
 </p>
+
+## 2nd Runner-Up, Digital Innovation Challenge 2026
+
+Kita placed **2nd Runner-Up** in Cagayan's first ever **Digital Innovation Challenge** and won **₱50,000**. This repository keeps the system as it stood at its final release.
+
+| Project record | |
+| :- | :- |
+| **Status** | Retired and archived, December 2026 |
+| **Award** | 2nd Runner-Up |
+| **Prize** | ₱50,000 |
+| **Event** | Digital Innovation Challenge 2026, the first in Cagayan |
+| **Built for** | Provincial Government of Cagayan |
+| **Final release** | [v0.5.0](https://github.com/m-njp/project-kita/tree/v0.5.0) |
+| **Turnover** | The challenge guidelines require winning teams to turn over the system |
 
 ---
 
