@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project is officially retired.** This repository is archived as a historical record and receives no further updates, fixes or support.
+>
+> Kita won **2nd Runner-Up** in Cagayan's first ever **Digital Innovation Challenge 2026**, with a prize of **PHP 50,000**. The challenge guidelines require winning teams to turn over the system.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/brand/kita-logo-reverse.svg">
